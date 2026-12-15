@@ -12,7 +12,7 @@ Edit `site.yaml`: domain (`site_url`), email, WhatsApp, booking link, Umami ID. 
 3. Commit. The card on the Work page, the filters and the page `/work/your-project/` appear by themselves, in English and Polish.
 
 ## Change texts
-- Labels, page titles for Google, questions and prices: `i18n/en.yaml`, `i18n/pl.yaml`, `i18n/nl.yaml`.
+- Labels, page titles for Google, questions and prices: `i18n/en.yaml`, `i18n/pl.yaml`, `i18n/nl.yaml`. 
 - Page layouts and the English copy: `templates/pages/`.
 - Polish versions of Work, Services, About and Privacy: the `replace` list in `i18n/pl.yaml` (English sentence: Polish sentence).
 
