@@ -33,3 +33,5 @@ html:not(.js) [data-ref=rootRef],html.seen [data-ref=rootRef]{display:none!impor
 img{max-width:100%}
 .aft{transition:clip-path .7s cubic-bezier(.65,0,.35,1)}
 .aft.dragging{transition:none}
+
+@media (max-width: 1024px){.stp{animation:none!important;opacity:1!important;transform:none!important}}

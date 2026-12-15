@@ -14,14 +14,14 @@ contact:
   button: Request my free check
   sending: Sending…
 about:
-  greetings: {en: "Hi, I’m Igor Gwiżdż. I design clear websites for builders, renovators and trades businesses across Europe.", nl: "Hoi, ik ben Igor Gwiżdż. Ik ontwerp heldere websites voor bouwbedrijven, renovatiebedrijven en vakmensen in heel Europa.", pl: "Cześć, jestem Igor Gwiżdż. Projektuję przejrzyste strony dla firm budowlanych, remontowych i fachowców w całej Europie."}
+  greetings: {en: "Hi, I’m Igor Gwiżdż. I design clear websites and brands for small businesses across Europe.", nl: "Hoi, ik ben Igor Gwiżdż. Ik ontwerp heldere websites en huisstijlen voor kleine bedrijven in heel Europa.", pl: "Cześć, jestem Igor Gwiżdż. Projektuję przejrzyste strony i marki dla małych firm w całej Europie."}
   markets: {en: For clients across Europe and international teams., nl: Voor klanten in Nederland en Vlaanderen., pl: Dla klientów w Polsce.}
   names: {en: English, nl: Nederlands, pl: Polski}
 seo:
-  home: {title: "Websites for builders and trades businesses | Clarus Studio", description: "Clear, fast websites and brands for builders, renovators and trades businesses across Europe. Fixed prices, live within a week, and a free website check."}
-  work: {title: "Work: websites and brands for real businesses | Clarus Studio", description: "Websites, logos and brand identities by Clarus Studio for Leśne Hrabstwo, Barber Limousine and IQ Media, plus homepage concepts for trades businesses."}
-  services: {title: "Services and prices: websites from €750 | Clarus Studio", description: "Websites, logos, Google Business Profile, care plans and project videos for trades businesses. Fixed prices from €750, most sites live within a week."}
-  about: {title: "About Igor Gwiżdż, web designer for trades | Clarus Studio", description: "Igor Gwiżdż designs websites for trades businesses, with over five years in creative design, a media design degree and construction experience. English, Dutch and Polish."}
+  home: {title: "Websites and brands for small businesses | Clarus Studio", description: "Clear, fast websites and brands for small and local businesses across Europe. Fixed prices, live within a week, and a free website check."}
+  work: {title: "Work: websites, logos and brands | Clarus Studio", description: "Websites, logos and brand identities by Clarus Studio for Leśne Hrabstwo, Barber Limousine and IQ Media, plus homepage concepts."}
+  services: {title: "Services and prices: websites from €750 | Clarus Studio", description: "Websites, logos, Google Business Profile, care plans and project videos for small businesses. Fixed prices from €750, most sites live within a week."}
+  about: {title: "About Igor Gwiżdż, web designer | Clarus Studio", description: "Igor Gwiżdż designs websites and brands for small businesses, with over five years in creative design and a degree in media design. English, Dutch and Polish."}
   contact: {title: "Free website check, contact | Clarus Studio", description: "Request a free website check: a short video with three concrete improvements for your website within 48 hours. Or message on WhatsApp."}
   privacy: {title: "Privacy policy | Clarus Studio", description: "How Clarus Studio handles the details you send through the contact form, and which services process them."}
   "404": {title: "Page not found | Clarus Studio", description: "This page could not be found."}

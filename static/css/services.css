@@ -27,3 +27,6 @@ html:not(.js) [data-ref=rootRef],html.seen [data-ref=rootRef]{display:none!impor
 img{max-width:100%}
 .aft{transition:clip-path .7s cubic-bezier(.65,0,.35,1)}
 .aft.dragging{transition:none}
+
+@media (max-width: 1080px){.prices{margin-left:auto;margin-right:auto}}
+@media (max-width: 640px){.prices>div{align-items:center;text-align:center}.prices .mid{padding:72px 24px 48px!important}.prices .mid>p:first-child{left:0!important;right:0}.prices .mid .btn{align-self:center!important}}

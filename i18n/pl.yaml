@@ -16,10 +16,10 @@ contact:
 about:
   markets: {en: Dla klientów z całej Europy i zespołów międzynarodowych., nl: Dla klientów w Holandii i Flandrii., pl: Dla klientów w Polsce.}
 seo:
-  home: {title: "Strony internetowe dla firm budowlanych i fachowców | Clarus Studio", description: "Przejrzyste, szybkie strony i identyfikacja wizualna dla firm budowlanych, remontowych i fachowców. Stałe ceny, strona gotowa w tydzień i darmowy audyt."}
-  work: {title: "Realizacje: strony i marki dla prawdziwych firm | Clarus Studio", description: "Strony, logo i identyfikacja wizualna od Clarus Studio dla Leśnego Hrabstwa, Barber Limousine i IQ Media oraz koncepcje stron dla fachowców."}
-  services: {title: "Usługi i ceny: strony od 3 200 zł | Clarus Studio", description: "Strony internetowe, logo, wizytówka Google, opieka i filmy z realizacji dla fachowców. Stałe ceny od 3 200 zł, większość stron gotowa w tydzień."}
-  about: {title: "O mnie: Igor Gwiżdż, projektant stron dla fachowców | Clarus Studio", description: "Igor Gwiżdż projektuje strony dla firm budowlanych: ponad pięć lat w projektowaniu, dyplom z projektowania mediów i doświadczenie na budowie. Polski, angielski, niderlandzki."}
+  home: {title: "Strony internetowe i marki dla małych firm | Clarus Studio", description: "Przejrzyste, szybkie strony i identyfikacja wizualna dla małych i lokalnych firm. Stałe ceny, strona gotowa w tydzień i darmowy audyt."}
+  work: {title: "Realizacje: strony, logo i marki | Clarus Studio", description: "Strony, logo i identyfikacja wizualna od Clarus Studio dla Leśnego Hrabstwa, Barber Limousine i IQ Media oraz koncepcje stron głównych."}
+  services: {title: "Usługi i ceny: strony od 3 200 zł | Clarus Studio", description: "Strony internetowe, logo, wizytówka Google, opieka i filmy z realizacji dla małych firm. Stałe ceny od 3 200 zł, większość stron gotowa w tydzień."}
+  about: {title: "O mnie: Igor Gwiżdż, projektant stron | Clarus Studio", description: "Igor Gwiżdż projektuje strony i marki dla małych firm: ponad pięć lat w projektowaniu i dyplom z projektowania mediów. Polski, angielski, niderlandzki."}
   contact: {title: "Darmowy audyt strony, kontakt | Clarus Studio", description: "Zamów darmowy audyt strony: w ciągu 48 godzin krótkie wideo z trzema konkretnymi usprawnieniami. Albo napisz na WhatsAppie."}
   privacy: {title: "Polityka prywatności | Clarus Studio", description: "Jak Clarus Studio przetwarza dane wysłane przez formularz kontaktowy i kto je przetwarza."}
   "404": {title: "Nie znaleziono strony | Clarus Studio", description: "Nie znaleziono tej strony."}
@@ -42,12 +42,12 @@ faqs:
     a: Tak. Pracuję po polsku, angielsku i niderlandzku i mogę zrobić stronę w kilku językach.
 replace:
   # Work page
-  "Websites, logos and brand identities for real businesses, plus concept designs for trades. Concepts are always marked as concepts.": "Strony, logo i identyfikacja wizualna dla prawdziwych firm oraz koncepcje stron dla fachowców. Koncepcje są zawsze oznaczone."
+  "Websites, logos and brand identities for my clients, plus a few homepage concepts. Concepts are always marked as concepts.": "Strony, logo i identyfikacja wizualna dla moich klientów oraz kilka koncepcji stron głównych. Koncepcje są zawsze oznaczone."
   "Filter projects": "Filtruj projekty"
   ">Work</h1>": ">Realizacje</h1>"
   # Services page
   ">Services</h1>": ">Usługi</h1>"
-  "Everything a trades business needs to be found and trusted online. Fixed prices, and one person to talk to.": "Wszystko, czego firma usługowa potrzebuje, by klienci ją znajdowali i jej ufali. Stałe ceny i jedna osoba do kontaktu."
+  "Everything a small business needs to be found and trusted online. Fixed prices, and one person to talk to.": "Wszystko, czego mała firma potrzebuje, by klienci ją znajdowali i jej ufali. Stałe ceny i jedna osoba do kontaktu."
   ">Websites<": ">Strony internetowe<"
   "Fast, clear sites built in Framer, designed for phones first and easy to update.": "Szybkie, przejrzyste strony projektowane najpierw z myślą o telefonie i łatwe do aktualizacji."
   ">Logo and brand<": ">Logo i identyfikacja<"
@@ -58,7 +58,7 @@ replace:
   "Hosting, updates and small changes, so your site never goes out of date.": "Hosting, aktualizacje i drobne zmiany, by strona nigdy się nie zestarzała."
   ">Project videos<": ">Filmy z realizacji<"
   "Short before-and-after films of your jobs for social media and your site.": "Krótkie filmy przed i po z Twoich realizacji do mediów społecznościowych i na stronę."
-  "Ads for people searching for your trade in your area. From spring.": "Reklamy dla osób, które szukają Twojej usługi w okolicy. Od wiosny."
+  "Ads for people searching for what you offer in your area. From spring.": "Reklamy dla osób, które szukają Twojej usługi w okolicy. Od wiosny."
   ">How a project runs<": ">Jak przebiega projekt<"
   "Four steps from a first call to a site that brings in work.": "Cztery kroki od pierwszej rozmowy do strony, która przynosi zlecenia."
   " Keep scrolling to move through them.": " Przewijaj, aby przejść przez nie po kolei."
@@ -112,8 +112,8 @@ replace:
   "Message on WhatsApp": "Napisz na WhatsAppie"
   "Book a free website check": "Zamów darmowy audyt strony"
   # About page
-  "I've worked on building sites and in design studios.": "Pracowałem na budowach i w studiach projektowych."
-  "I'm Igor Gwiżdż, a designer with over five years of experience in creative design. I studied media design, then spent over a year working in construction. That's where I saw how much good work gets lost behind weak websites.": "Nazywam się Igor Gwiżdż i od ponad pięciu lat zajmuję się projektowaniem. Studiowałem projektowanie mediów, a potem ponad rok pracowałem w budownictwie. Tam zobaczyłem, ile dobrej roboty ginie przez słabe strony internetowe."
+  "Good businesses deserve websites that show it.": "Dobre firmy zasługują na strony, które to pokazują."
+  "I'm Igor Gwiżdż, a designer with over five years of experience in creative design and a degree in media design. I've seen how much good work gets lost behind weak websites, and that's what I fix.": "Nazywam się Igor Gwiżdż. Od ponad pięciu lat zajmuję się projektowaniem i mam dyplom z projektowania mediów. Widziałem, ile dobrej roboty ginie przez słabe strony internetowe, i właśnie to naprawiam."
   "Clarus is Latin for clear. That's the whole idea: a website that shows in seconds why a customer should call you.": "Clarus po łacinie znaczy jasny. Na tym polega cały pomysł: strona, która w kilka sekund pokazuje, dlaczego klient ma do Ciebie zadzwonić."
   "One designer, three languages": "Jeden projektant, trzy języki"
   "Talk to me in the language you're most comfortable with. Your website can be in all three.": "Rozmawiaj ze mną w języku, w którym czujesz się najswobodniej. Twoja strona może być we wszystkich trzech."
@@ -124,8 +124,6 @@ replace:
   "Mediavormgeving: visual design, branding and interaction.": "Mediavormgeving: projektowanie wizualne, identyfikacja i interakcja."
   "Internship at Cyberspace Solutions, Malta": "Staż w Cyberspace Solutions na Malcie"
   "Six months of web and design work for international clients.": "Sześć miesięcy pracy przy stronach i grafice dla klientów z różnych krajów."
-  "Over a year in construction": "Ponad rok w budownictwie"
-  "I know the work, the hours and what your customers ask about.": "Znam tę pracę, godziny i pytania, które zadają Twoi klienci."
   "Recognised for teaching HTML and CSS": "Wyróżnienie za nauczanie HTML i CSS"
   "Certified for outstanding work assisting in web development lessons.": "Certyfikat za wyjątkową pracę jako asystent na zajęciach z tworzenia stron."
   ">How I work<": ">Jak pracuję<"

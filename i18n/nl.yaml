@@ -15,7 +15,7 @@ contact:
   button: Vraag mijn gratis check aan
   sending: Verzenden…
 seo:
-  home: {title: "Websites voor bouwbedrijven en vakmensen | Clarus Studio", description: "Heldere, snelle websites en huisstijlen voor bouwbedrijven, renovatiebedrijven en vakmensen. Vaste prijzen, binnen een week live en een gratis websitecheck."}
+  home: {title: "Websites en huisstijlen voor kleine bedrijven | Clarus Studio", description: "Heldere, snelle websites en huisstijlen voor kleine en lokale bedrijven. Vaste prijzen, binnen een week live en een gratis websitecheck."}
   contact: {title: "Gratis websitecheck, contact | Clarus Studio", description: "Vraag een gratis websitecheck aan: binnen 48 uur een korte video met drie concrete verbeteringen voor je website. Of stuur een WhatsApp."}
 replace_all:
   'aria-label="Main"': 'aria-label="Hoofdmenu"'
