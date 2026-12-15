@@ -1,0 +1,50 @@
+<header style="font-family: 'Archivo', system-ui, sans-serif; color: #EFE6DC; background: transparent">
+<div class="wrap" style="max-width: 1320px; margin: 0 auto; padding: 28px 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 40px">
+<a href="{{ h.home }}" aria-label="Clarus Studio home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #EFE6DC">
+<span style="display: inline-flex; align-items: baseline; color: #EFE6DC; font-family: 'Syne', sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-size: 30px"><svg aria-hidden="true" viewBox="12 12 96 96" style="width: 0.62em; height: 0.62em; margin-right: 0.025em; flex: none"><path d="M91.52 35.37A40 40 0 1 0 91.52 84.63" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="60" cy="60" r="11" fill="#A07CF2"/></svg>larus</span>
+</a>
+<nav class="navlinks" aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 36px; font-size: 15px">
+<span role="group" aria-label="Language" style="display: inline-flex; gap: 12px; font-size: 13px; letter-spacing: 0.02em"><a href="{{ h.en }}" lang="en" aria-current="{{ lc.en }}" style="color: {{ lcol.en }}; text-decoration: none; padding: 10px 0">EN</a><a href="{{ h.nl }}" lang="nl" aria-current="{{ lc.nl }}" style="color: {{ lcol.nl }}; text-decoration: none; padding: 10px 0">NL</a><a href="{{ h.pl }}" lang="pl" aria-current="{{ lc.pl }}" style="color: {{ lcol.pl }}; text-decoration: none; padding: 10px 0">PL</a></span>
+<a href="{{ url('work') }}" aria-current="{{ cur.work }}" style="color: #EFE6DC; text-decoration: {{ u.work }}; text-underline-offset: 8px; text-decoration-thickness: 1px; padding: 10px 0">{{ t.work }}</a>
+<a href="{{ url('services') }}" aria-current="{{ cur.services }}" style="color: #EFE6DC; text-decoration: {{ u.services }}; text-underline-offset: 8px; text-decoration-thickness: 1px; padding: 10px 0">{{ t.services }}</a>
+<a href="{{ url('about') }}" aria-current="{{ cur.about }}" style="color: #EFE6DC; text-decoration: {{ u.about }}; text-underline-offset: 8px; text-decoration-thickness: 1px; padding: 10px 0">{{ t.about }}</a>
+<a class="btn" href="{{ h.contact }}" aria-current="{{ cur.contact }}" style="color: #EFE6DC; text-decoration: none; padding: 11px 20px; border: 1px solid #EFE6DC; border-radius: 999px">{{ t.contact }}</a>
+</nav>
+<button class="menubtn btn" type="button" data-on-click="toggleMenu" aria-expanded="{{ menuExp }}" style="display: none; align-items: center; gap: 10px; border: 1px solid #EFE6DC; background: transparent; color: #EFE6DC; font: 400 15px 'Archivo', sans-serif; padding: 10px 20px; min-height: 44px; border-radius: 999px; cursor: pointer"><span aria-hidden="true" style="display: inline-flex; flex-direction: column; gap: 4px"><span style="display: block; width: 16px; height: 1px; background: #EFE6DC"></span><span style="display: block; width: 16px; height: 1px; background: #EFE6DC"></span></span>{{ t.menu }}</button>
+</div>
+<div data-ref="barRef" aria-hidden="{{ barHidden }}" style="position: fixed; top: 0; left: 0; right: 0; z-index: 100; transform: translateY({{ barY }}); visibility: {{ barVis }}; transition: transform 0.55s cubic-bezier(.2,.8,.2,1), visibility 0s linear {{ visDelay }}; background: rgba(28,21,18,0.84); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px)">
+<div class="wrap" style="max-width: 1320px; margin: 0 auto; padding: 18px 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 40px">
+<a href="{{ h.home }}" aria-label="Clarus Studio home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #EFE6DC">
+<span style="display: inline-flex; align-items: baseline; color: #EFE6DC; font-family: 'Syne', sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-size: 26px"><svg aria-hidden="true" viewBox="12 12 96 96" style="width: 0.62em; height: 0.62em; margin-right: 0.025em; flex: none"><path d="M91.52 35.37A40 40 0 1 0 91.52 84.63" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="60" cy="60" r="11" fill="#A07CF2"/></svg>larus</span>
+</a>
+<nav class="navlinks" aria-label="Main, pinned" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 36px; font-size: 15px">
+<span role="group" aria-label="Language" style="display: inline-flex; gap: 12px; font-size: 13px; letter-spacing: 0.02em"><a href="{{ h.en }}" lang="en" aria-current="{{ lc.en }}" style="color: {{ lcol.en }}; text-decoration: none; padding: 10px 0">EN</a><a href="{{ h.nl }}" lang="nl" aria-current="{{ lc.nl }}" style="color: {{ lcol.nl }}; text-decoration: none; padding: 10px 0">NL</a><a href="{{ h.pl }}" lang="pl" aria-current="{{ lc.pl }}" style="color: {{ lcol.pl }}; text-decoration: none; padding: 10px 0">PL</a></span>
+<a href="{{ url('work') }}" style="color: #EFE6DC; text-decoration: {{ u.work }}; text-underline-offset: 8px; text-decoration-thickness: 1px; padding: 8px 0">{{ t.work }}</a>
+<a href="{{ url('services') }}" style="color: #EFE6DC; text-decoration: {{ u.services }}; text-underline-offset: 8px; text-decoration-thickness: 1px; padding: 8px 0">{{ t.services }}</a>
+<a href="{{ url('about') }}" style="color: #EFE6DC; text-decoration: {{ u.about }}; text-underline-offset: 8px; text-decoration-thickness: 1px; padding: 8px 0">{{ t.about }}</a>
+<a class="btn" href="{{ h.contact }}" style="background: #6E35E0; color: #FFFFFF; text-decoration: none; padding: 10px 20px; border-radius: 999px">{{ t.contact }}</a>
+</nav>
+<button class="menubtn btn" type="button" data-on-click="toggleMenu" aria-expanded="{{ menuExp }}" style="display: none; align-items: center; gap: 10px; border: 1px solid #EFE6DC; background: transparent; color: #EFE6DC; font: 400 15px 'Archivo', sans-serif; padding: 10px 20px; min-height: 44px; border-radius: 999px; cursor: pointer"><span aria-hidden="true" style="display: inline-flex; flex-direction: column; gap: 4px"><span style="display: block; width: 16px; height: 1px; background: #EFE6DC"></span><span style="display: block; width: 16px; height: 1px; background: #EFE6DC"></span></span>{{ t.menu }}</button>
+</div>
+</div>
+<div aria-hidden="true" style="position: fixed; top: 0; left: 0; right: 0; height: 1px; z-index: 101; pointer-events: none; transform: translateY({{ progY }}); transition: transform 0.55s cubic-bezier(.2,.8,.2,1)">
+<div data-ref="progRef" style="height: 1px; background: #A07CF2; transform-origin: 0 50%; transform: scaleX(0)"></div>
+</div>
+<div data-menu hidden role="dialog" aria-modal="true" aria-label="Menu" style="position: fixed; inset: 0; z-index: 300; background: #1C1512; display: flex; flex-direction: column; padding: 24px; box-sizing: border-box">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 64px">
+<a href="{{ h.home }}" aria-label="Clarus Studio home" style="display: flex; align-items: center; text-decoration: none; color: #EFE6DC"><span style="display: inline-flex; align-items: baseline; color: #EFE6DC; font-family: 'Syne', sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-size: 30px"><svg aria-hidden="true" viewBox="12 12 96 96" style="width: 0.62em; height: 0.62em; margin-right: 0.025em; flex: none"><path d="M91.52 35.37A40 40 0 1 0 91.52 84.63" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="60" cy="60" r="11" fill="#A07CF2"/></svg>larus</span></a>
+<button type="button" data-on-click="toggleMenu" style="border: 1px solid #EFE6DC; background: transparent; color: #EFE6DC; font: 400 15px 'Archivo', sans-serif; padding: 10px 20px; min-height: 44px; border-radius: 999px; cursor: pointer">{{ t.close }}</button>
+</div>
+<nav aria-label="Menu" style="display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-bottom: auto">
+<a href="{{ h.home }}" style="color: #EFE6DC; text-decoration: none; font-family: 'Syne', sans-serif; font-weight: 600; font-size: 44px; line-height: 1.15; letter-spacing: -0.03em; padding: 4px 0">{{ t.home }}</a>
+<a href="{{ url('work') }}" style="color: #EFE6DC; text-decoration: none; font-family: 'Syne', sans-serif; font-weight: 600; font-size: 44px; line-height: 1.15; letter-spacing: -0.03em; padding: 4px 0">{{ t.work }}</a>
+<a href="{{ url('services') }}" style="color: #EFE6DC; text-decoration: none; font-family: 'Syne', sans-serif; font-weight: 600; font-size: 44px; line-height: 1.15; letter-spacing: -0.03em; padding: 4px 0">{{ t.services }}</a>
+<a href="{{ url('about') }}" style="color: #EFE6DC; text-decoration: none; font-family: 'Syne', sans-serif; font-weight: 600; font-size: 44px; line-height: 1.15; letter-spacing: -0.03em; padding: 4px 0">{{ t.about }}</a>
+<a href="{{ h.contact }}" style="color: #EFE6DC; text-decoration: none; font-family: 'Syne', sans-serif; font-weight: 600; font-size: 44px; line-height: 1.15; letter-spacing: -0.03em; padding: 4px 0">{{ t.contact }}</a>
+</nav>
+<a class="btn" href="{{ h.contact }}" style="align-self: flex-start; background: #6E35E0; color: #FFFFFF; text-decoration: none; padding: 18px 30px; border-radius: 999px; font-weight: 500; margin-bottom: 24px">{{ t.book }}</a>
+<div style="margin-bottom: 16px; font-size: 15px"><span role="group" aria-label="Language" style="display: inline-flex; gap: 12px; font-size: 15px; letter-spacing: 0.02em"><a href="{{ h.en }}" lang="en" aria-current="{{ lc.en }}" style="color: {{ lcol.en }}; text-decoration: none; padding: 10px 0">EN</a><a href="{{ h.nl }}" lang="nl" aria-current="{{ lc.nl }}" style="color: {{ lcol.nl }}; text-decoration: none; padding: 10px 0">NL</a><a href="{{ h.pl }}" lang="pl" aria-current="{{ lc.pl }}" style="color: {{ lcol.pl }}; text-decoration: none; padding: 10px 0">PL</a></span></div>
+<p style="margin: 0; color: #B3A396; font-size: 15px">{{ t.city }}</p>
+</div>
+
+</header>

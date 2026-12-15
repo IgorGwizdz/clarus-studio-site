@@ -1,0 +1,56 @@
+<div class="cc" style="font-family: 'Archivo', system-ui, sans-serif; color: #EFE6DC; background: #1C1512; font-size: 17px; line-height: 1.65; overflow-x: clip">
+<a class="skip" href="#main">{{ L.skip }}</a>
+{{ part('Loader') }}
+{{ part('Header', active='work') }}
+
+<main id="main">
+<section class="wrap pti" style="max-width: 1320px; margin: 0 auto; padding: 180px 48px 96px">
+<a class="in" href="{{ url('work') }}" style="display: inline-block; margin-bottom: 40px; color: #B3A396; text-underline-offset: 6px; text-decoration-thickness: 1px">{{ L.all_work }}</a>
+<p class="in" style="margin: 0 0 18px; color: #A07CF2; font-size: 15px">{{ p.kind_label }}</p>
+<h1 class="in" style="margin: 0 0 32px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: clamp(44px, 7vw, 104px); line-height: 0.96; letter-spacing: -0.035em">{{ p.name }}</h1>
+<p class="in" style="animation-delay: 0.2s; margin: 0 0 72px; font-size: 21px; color: #D8CCC0; max-width: 30em">{{ p.intro }}</p>
+<dl class="in" style="animation-delay: 0.3s; margin: 0; display: flex; flex-wrap: wrap; gap: 24px 32px">
+{% for k, v in p.meta %}<div style="flex: 1 1 200px; min-width: 0; padding-top: 18px; border-top: 1px solid rgba(239,230,220,0.14)"><dt style="margin: 0 0 4px; font-size: 14px; color: #B3A396">{{ k }}</dt><dd style="margin: 0">{{ v }}</dd></div>{% endfor %}
+</dl>
+</section>
+
+<section class="wrap" style="max-width: 1320px; margin: 0 auto; padding: 0 48px 200px">
+<div class="rv" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; background: {{ p.hero_bg }}"><img src="{{ img(p.hero) }}" alt="{{ p.hero_alt }}" width="1600" height="900" fetchpriority="high" style="display: block; width: 100%; height: 100%; object-fit: {{ p.hero_fit }}; object-position: 50% 50%"></div>
+</section>
+
+<section class="wrap pb" style="max-width: 1320px; margin: 0 auto; padding: 0 48px 200px; display: flex; flex-wrap: wrap; gap: 72px 96px">
+<div class="rv" style="flex: 1 1 420px; min-width: 0"><h2 style="margin: 0 0 20px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: 28px; letter-spacing: -0.02em">{{ L.the_client }}</h2><p style="margin: 0; color: #CDBFB2">{{ p.client }}</p></div>
+<div class="rv2" style="flex: 1 1 420px; min-width: 0"><h2 style="margin: 0 0 20px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: 28px; letter-spacing: -0.02em">{{ L.the_challenge }}</h2><p style="margin: 0; color: #CDBFB2">{{ p.challenge }}</p></div>
+</section>
+
+<section class="wrap pb" style="max-width: 1320px; margin: 0 auto; padding: 0 48px 200px; display: flex; flex-wrap: wrap; gap: 64px 96px; align-items: flex-start">
+<div class="rv" style="flex: 3 1 520px; min-width: 0"><h2 style="margin: 0 0 24px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.05; letter-spacing: -0.035em">{{ L.what_i_did }}</h2>
+<ul style="list-style: none; margin: 0 0 32px; padding: 0; color: #CDBFB2; border-bottom: 1px solid rgba(239,230,220,0.1)">{% for x in p.did %}<li style="padding: 18px 0; border-top: 1px solid rgba(239,230,220,0.1)">{{ x }}</li>{% endfor %}</ul>
+{% if p.link %}<a class="btn" href="{{ p.link }}" rel="noopener" target="_blank" style="display: inline-block; border: 1px solid #EFE6DC; color: #EFE6DC; text-decoration: none; padding: 15px 26px; border-radius: 999px">{{ p.link_label }}</a>{% endif %}
+</div>
+<aside class="rv2 cardm" style="flex: 2 1 340px; min-width: 0; padding: 40px; border-radius: 22px; background: #2A1F1A; border: 1px solid rgba(160,124,242,0.45); box-shadow: 0 40px 90px -40px rgba(110,53,224,0.55)">
+<p style="margin: 0 0 18px; color: #A07CF2; font-size: 14px">{{ L.plan_fits }}</p>
+<h2 style="margin: 0 0 4px; font-weight: 500; font-size: 20px">{{ p.plan.name }}</h2>
+<p style="margin: 0 0 20px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: 48px; line-height: 1.05; letter-spacing: -0.04em">{{ p.plan.price }}</p>
+<p style="margin: 0 0 28px; color: #B3A396; font-size: 15px">{{ p.plan_text }}</p>
+<a class="btn" href="{{ url('services') }}" style="display: inline-block; background: #6E35E0; color: #FFFFFF; text-decoration: none; padding: 15px 26px; border-radius: 999px; font-weight: 500">{{ L.compare_plans }}</a>
+</aside>
+</section>
+
+{% if p.gallery %}
+<section class="wrap pb" style="max-width: 1320px; margin: 0 auto; padding: 0 48px 240px">
+<h2 class="rv" style="margin: 0 0 48px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.05; letter-spacing: -0.035em">{{ L.versions }}</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+{% for g in p.gallery %}<figure class="rv" style="min-width: 0; margin: 0; aspect-ratio: 1 / 1; border-radius: 6px; overflow: hidden; background: {{ g.bg }}"><img src="{{ img(g.src) }}" alt="{{ g.alt }}" loading="lazy" width="800" height="800" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>{% endfor %}
+</div>
+</section>
+{% endif %}
+
+<section class="wrap pb" style="max-width: 1320px; margin: 0 auto; padding: 0 48px 280px">
+<a class="rv q" href="{{ p.next.url }}" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; padding-top: 40px; border-top: 1px solid rgba(239,230,220,0.14); text-decoration: none; color: #EFE6DC"><span><span style="display: block; color: #B3A396; font-size: 15px; margin-bottom: 8px">{{ L.next_project }}</span><span style="font-family: 'Syne', sans-serif; font-weight: 600; font-size: clamp(36px, 5vw, 72px); line-height: 1; letter-spacing: -0.035em">{{ p.next.name }}</span></span><span aria-hidden="true" style="font-size: 40px; color: #A07CF2">&#8599;</span></a>
+</section>
+</main>
+
+{{ part('Cursor') }}
+{{ part('Footer') }}
+</div>

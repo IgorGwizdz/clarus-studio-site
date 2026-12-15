@@ -1,0 +1,12 @@
+# Clarus Studio site settings. Change a value here, push to GitHub, and Netlify rebuilds the site.
+site_url: https://clarus-studio.netlify.app   # change to your own domain once it is connected
+name: Clarus Studio
+owner: Igor Gwiżdż
+email: igorgidz@gmail.com          # shown on the site; form notifications are set in Netlify (Forms > Notifications)
+whatsapp: "31684404198"            # digits only, with country code
+whatsapp_label: +31 6 8440 4198
+booking_url: https://calendly.com/igorgidz
+umami_id: dcd0e795-5bd2-4b4d-981e-4f2a5ebb2607
+city: Warsaw
+country: PL
+languages: [en, pl, nl]            # en is the main language at /

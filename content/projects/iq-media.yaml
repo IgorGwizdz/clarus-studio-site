@@ -1,0 +1,41 @@
+slug: iq-media
+order: 3
+kind: brand
+categories: [brand]
+name: IQ Media
+plan: one-page
+card_image: images/iq-logo-color.webp
+card_fit: contain
+card_bg: "#1B1E25"
+hero: images/iq-logo-color.webp
+hero_fit: contain
+hero_bg: "#1B1E25"
+link: ""
+gallery:
+  - {src: images/iq-logo-light.webp, bg: "#FFFFFF"}
+  - {src: images/iq-logo-dark.webp, bg: "#1C1C1C"}
+  - {src: images/iq-wordmark.webp, bg: "#1C1C1C"}
+en:
+  title: "IQ Media: brand identity for a social media agency"
+  card_tags: Logo, identity
+  card_text: Brand identity for a social media agency, built to stand out in a feed.
+  intro: Brand identity for a social media agency. A wordmark built to stand out in a feed, on light and on dark.
+  meta: [[Client, "IQ Media, social media agency"], [Work, Logo and brand identity], [Versions, "Light, dark, colour, wordmark"], [Language, English]]
+  client: IQ Media is a social media agency for small businesses that want to look sharp online without hiring a full marketing team.
+  challenge: A social media agency is judged on its own feed first. The logo had to stand out in a small round profile picture, work on light and dark backgrounds, and feel playful without losing weight.
+  did: [A bold, wide wordmark that stays readable at profile-picture size., An oval frame that holds the name together and crops cleanly into a circle., Flowing 3D shapes that give the brand movement and a sense of fun., "Versions for light and dark, in black and white and in gold and blue, plus a plain oval for small sizes."]
+  plan_text: For a new business that needs to look professional fast. Paired with this identity, one clear page with work examples and a contact form gives a young agency a place to send its first leads.
+  hero_alt: IQ Media logo in gold and blue on a dark background
+  gallery_alt: [IQ Media logo in grey on white, IQ Media logo in grey on black, "IQ Media wordmark in its oval, white on black"]
+pl:
+  title: "IQ Media: identyfikacja wizualna agencji social media"
+  card_tags: Logo, identyfikacja
+  card_text: Identyfikacja wizualna agencji social media, zaprojektowana, by wyróżniać się w feedzie.
+  intro: Identyfikacja wizualna agencji social media. Logotyp, który wyróżnia się w feedzie, na jasnym i ciemnym tle.
+  meta: [[Klient, "IQ Media, agencja social media"], [Zakres, Logo i identyfikacja wizualna], [Wersje, "Jasna, ciemna, kolorowa, sam napis"], [Język, angielski]]
+  client: IQ Media to agencja social media dla małych firm, które chcą dobrze wyglądać w sieci bez zatrudniania całego działu marketingu.
+  challenge: Agencję social media ocenia się najpierw po jej własnym profilu. Logo musiało wyróżniać się w małym okrągłym zdjęciu profilowym, działać na jasnym i ciemnym tle i być lekkie, a przy tym nie tracić powagi.
+  did: [Mocny, szeroki logotyp, czytelny nawet w rozmiarze zdjęcia profilowego., Owalna ramka, która spina nazwę i dobrze mieści się w kole., Płynne kształty 3D, które dodają marce ruchu i lekkości., "Wersje na jasne i ciemne tło, w czerni i bieli oraz w złocie i błękicie, plus prosty owal do małych rozmiarów."]
+  plan_text: Dla nowej firmy, która musi szybko wyglądać profesjonalnie. Razem z tą identyfikacją jedna przejrzysta strona z przykładami prac i formularzem daje młodej agencji miejsce, do którego może kierować pierwszych klientów.
+  hero_alt: Logo IQ Media w złocie i błękicie na ciemnym tle
+  gallery_alt: [Logo IQ Media w szarości na białym tle, Logo IQ Media w szarości na czarnym tle, "Napis IQ Media w owalu, biały na czarnym"]

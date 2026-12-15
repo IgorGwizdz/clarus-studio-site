@@ -1,0 +1,35 @@
+
+body{margin:0;background:#1C1512}
+a{color:#EFE6DC}a:hover{color:#C4AEF5}
+:focus-visible{outline:2px solid #A07CF2;outline-offset:4px}
+@keyframes rv{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes zoomin{from{opacity:0;transform:scale(1.12)}to{opacity:1;transform:scale(1.04)}}
+.in{animation:rv 1.4s cubic-bezier(.2,.7,.2,1) both}
+.zoom{animation:zoomin 2.4s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline: view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 100%}.rv2{animation:rv linear both;animation-timeline:view();animation-range:entry 20% entry 100%}:is(.rv,.rv2):nth-child(2 of :is(.rv,.rv2)){animation-range:entry 10% entry 100%}:is(.rv,.rv2):nth-child(3 of :is(.rv,.rv2)){animation-range:entry 18% entry 100%}:is(.rv,.rv2):nth-child(n+4 of :is(.rv,.rv2)){animation-range:entry 24% entry 100%}}
+.cmp input[type=range]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:5}
+.cmp:focus-within .knob{outline:2px solid #A07CF2;outline-offset:4px}
+.btn{transition:transform .35s cubic-bezier(.2,.9,.25,1),box-shadow .35s,filter .35s}
+.btn:hover{box-shadow:0 16px 40px -14px rgba(110,53,224,.75);filter:brightness(1.12)}
+.btn:not(.mag):hover{transform:translateY(-3px)}
+.btn:not(.mag):active{transform:scale(.95);transition-duration:.08s}
+.mag:active > span{transform:scale(.94)!important}
+.mag .t1,.mag .t2{display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.mag .t2{position:absolute;left:0;right:0;top:0;text-align:center;transform:translateY(115%)}
+.mag:hover .t1,.mag:focus-visible .t1{transform:translateY(-115%)}
+.mag:hover .t2,.mag:focus-visible .t2{transform:none}
+.q{transition:color .3s}.q:hover{color:#C4AEF5}
+@media (pointer: fine){html.cc-on .cc,html.cc-on .cc *{cursor:none!important}}
+::selection{background:#6E35E0;color:#FFFFFF}
+html{scrollbar-width:none;scroll-behavior:smooth}html::-webkit-scrollbar{display:none}body{-ms-overflow-style:none}
+@media (max-width: 1024px){.pt{padding-top:240px!important}.pb{padding-bottom:240px!important}.off{margin-top:0!important}}
+@media (max-width: 640px){.wrap{padding-left:24px!important;padding-right:24px!important}.pt{padding-top:150px!important}.pb{padding-bottom:150px!important}.pti{padding-top:120px!important}.hero{height:760px!important}.hint{display:none!important}.stk{position:static!important}.cardm{padding:28px!important;min-height:0!important}.cmp{height:440px!important}.ah{font-size:30px!important}.ahide{display:none!important}.bpage{width:100%!important}.bhide{display:none!important}.blogo{font-size:14px!important}.bburger{display:inline-flex!important}.mtog{display:flex!important}.cmph,.cmpl{display:none!important}.cmp{height:520px!important}.aft{transition:clip-path .7s cubic-bezier(.65,0,.35,1)}.dsk{display:none!important}.mob{display:inline!important}.bhours{display:none!important}.bsub{font-size:12px!important;margin-bottom:14px!important}.bhero{height:230px!important}.bfeat{display:flex!important;flex-direction:column;gap:14px!important;padding:20px 22px!important}.bfeat>div{display:grid;grid-template-columns:40px 1fr;column-gap:12px;text-align:left!important}.bfeat>div>span{grid-row:span 2;margin:0!important;width:36px!important;height:36px!important}.apad{padding:22px!important}.abrand{font-size:18px!important}.abtn{padding:11px 16px!important;font-size:14px!important}.acall{display:none!important}.hcard{width:300px!important;height:auto!important;min-height:460px}.hhead{width:300px!important}.trk{padding-left:24px!important;padding-right:24px!important}.mid{margin:0!important}.navlinks{display:none!important}.menubtn{display:inline-flex!important}}
+.skip{position:absolute;left:-9999px;top:16px;z-index:500;background:#6E35E0;color:#FFFFFF;padding:12px 18px;border-radius:999px;text-decoration:none}.skip:focus{left:16px}
+@media (prefers-reduced-motion: reduce){.in,.rv,.rv2,.zoom{animation:none!important}.mag,.mag span{transform:none!important}}
+
+/* site build additions */
+html:not(.js) [data-ref=rootRef],html.seen [data-ref=rootRef]{display:none!important}
+[hidden]{display:none!important}
+img{max-width:100%}
+.aft{transition:clip-path .7s cubic-bezier(.65,0,.35,1)}
+.aft.dragging{transition:none}

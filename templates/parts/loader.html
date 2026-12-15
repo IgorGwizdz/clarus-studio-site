@@ -1,0 +1,12 @@
+{% if show %}
+<div data-ref="rootRef" role="status" aria-live="polite" aria-label="Loading" style="position: fixed; inset: 0; z-index: 1000; background: #1C1512; color: #EFE6DC; font-family: 'Archivo', system-ui, sans-serif; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(110,53,224,0.28), rgba(110,53,224,0) 65%); filter: blur(30px)"></div>
+<svg aria-hidden="true" viewBox="0 0 400 400" style="position: absolute; width: min(72vmin, 520px); height: min(72vmin, 520px); transform: rotate(-90deg)">
+<circle cx="200" cy="200" r="190" fill="none" stroke="rgba(239,230,220,0.08)" stroke-width="1"></circle>
+<circle data-ref="ringRef" cx="200" cy="200" r="190" fill="none" stroke="#A07CF2" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="1194" stroke-dashoffset="1194"></circle>
+</svg>
+<p data-ref="wordRef" style="position: relative; margin: 0; font-family: 'Syne', sans-serif; font-weight: 700; font-size: clamp(56px, 11vw, 150px); line-height: 1; letter-spacing: -0.04em; opacity: 0" aria-label="Clarus"><span aria-hidden="true" style="display: inline-flex; align-items: baseline"><svg viewBox="12 12 96 96" style="width: 0.62em; height: 0.62em; margin-right: 0.025em; flex: none"><path d="M91.52 35.37A40 40 0 1 0 91.52 84.63" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="60" cy="60" r="11" fill="#A07CF2"/></svg>larus</span></p>
+<p style="position: absolute; left: 32px; bottom: 28px; margin: 0; font-size: 14px; color: #B3A396">Clearing the view</p>
+<p data-ref="countRef" style="position: absolute; right: 32px; bottom: 28px; margin: 0; font-size: 14px; color: #B3A396; font-variant-numeric: tabular-nums">0</p>
+</div>
+{% endif %}

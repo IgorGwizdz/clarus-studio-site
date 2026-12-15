@@ -1,0 +1,22 @@
+<footer style="position: relative; overflow: hidden; font-family: 'Archivo', system-ui, sans-serif; color: #EFE6DC; background: #2A1F1A">
+<img data-ref="imgRef" src="{{ asset("81d13d4bab29d5d2878d285c41a2ff79") }}" alt="" style="position: absolute; inset: -80px; width: calc(100% + 160px); height: calc(100% + 160px); object-fit: cover; opacity: 0.35; filter: blur(5px); transform: scale(1.08); pointer-events: none">
+<div style="position: relative; z-index: 1">
+{% if showCta %}
+<div class="wrap pt pb" style="max-width: 1320px; margin: 0 auto; padding: 340px 48px 300px">
+<p class="rv" style="margin: 0 0 56px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: clamp(40px, 5.6vw, 84px); line-height: 1; letter-spacing: -0.035em; max-width: 11em">{{ t.cta }}</p>
+<a class="btn rv" href="{{ contactHref }}" style="display: inline-block; background: #6E35E0; color: #FFFFFF; text-decoration: none; padding: 20px 34px; border-radius: 999px; font-weight: 500; font-size: 17px">{{ t.book }}</a>
+</div>
+{% endif %}
+<div class="wrap" style="max-width: 1320px; margin: 0 auto; padding: 48px 48px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 40px; font-size: 15px; color: #CDBFB2">
+<a href="{{ homeHref }}" aria-label="Clarus Studio home" style="display: flex; align-items: center; color: #EFE6DC; text-decoration: none"><span style="display: inline-flex; align-items: baseline; color: #EFE6DC; font-family: 'Syne', sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-size: 34px"><svg aria-hidden="true" viewBox="12 12 96 96" style="width: 0.62em; height: 0.62em; margin-right: 0.025em; flex: none"><path d="M91.52 35.37A40 40 0 1 0 91.52 84.63" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="60" cy="60" r="11" fill="#A07CF2"/></svg>larus</span></a>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 8px 32px">
+<a href="{{ url('work') }}" style="color: #EFE6DC; text-decoration: none">{{ t.work }}</a>
+<a href="{{ url('services') }}" style="color: #EFE6DC; text-decoration: none">{{ t.services }}</a>
+<a href="{{ url('about') }}" style="color: #EFE6DC; text-decoration: none">{{ t.about }}</a>
+<a href="{{ contactHref }}" style="color: #EFE6DC; text-decoration: none">{{ t.contact }}</a>
+<a href="{{ url('privacy') }}" style="color: #EFE6DC; text-decoration: none">{{ t.privacy }}</a>
+</nav>
+<span>{{ t.city }} <a href="mailto:{{ site.email }}" style="color: #EFE6DC">{{ site.email }}</a></span>
+</div>
+</div>
+</footer>

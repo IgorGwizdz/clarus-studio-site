@@ -1,0 +1,44 @@
+# English texts. Page copy lives in the templates; these are shared labels, SEO and lists.
+locale: en_GB
+header: {home: Home, work: Work, services: Services, about: About, contact: Contact, menu: Menu, close: Close, book: Book a free website check, city: "Warsaw, working across Europe"}
+footer: {cta: "Let’s make your business easy to see.", book: Book a free website check, city: "Warsaw, working across Europe.", work: Work, services: Services, about: About, contact: Contact, privacy: Privacy}
+labels: {skip: Skip to content, all_work: All work, the_client: The client, the_challenge: The challenge, what_i_did: What I did, plan_fits: The plan that fits, compare_plans: Compare the plans, versions: Versions, next_project: Next project, view_project: View project, client: Client project, brand: Brand project, concept: Concept}
+filters: {all: All work, web: Websites, brand: Logos and brands, concept: Concepts}
+plans:
+  one-page: {name: One-page site, price: "€750"}
+  business: {name: Business site, price: "€1,400"}
+  brand: {name: Website and brand, price: "€1,900"}
+home: {brand_default: Brouwer Dakwerken}
+contact:
+  chips: [[site, New website], [brand, Logo and brand], [google, Google profile], [care, Care plan], [video, Project videos]]
+  button: Request my free check
+  sending: Sending…
+about:
+  greetings: {en: "Hi, I’m Igor Gwiżdż. I design clear websites for builders, renovators and trades businesses across Europe.", nl: "Hoi, ik ben Igor Gwiżdż. Ik ontwerp heldere websites voor bouwbedrijven, renovatiebedrijven en vakmensen in heel Europa.", pl: "Cześć, jestem Igor Gwiżdż. Projektuję przejrzyste strony dla firm budowlanych, remontowych i fachowców w całej Europie."}
+  markets: {en: For clients across Europe and international teams., nl: Voor klanten in Nederland en Vlaanderen., pl: Dla klientów w Polsce.}
+  names: {en: English, nl: Nederlands, pl: Polski}
+seo:
+  home: {title: "Websites for builders and trades businesses | Clarus Studio", description: "Clear, fast websites and brands for builders, renovators and trades businesses across Europe. Fixed prices, live within a week, and a free website check."}
+  work: {title: "Work: websites and brands for real businesses | Clarus Studio", description: "Websites, logos and brand identities by Clarus Studio for Leśne Hrabstwo, Barber Limousine and IQ Media, plus homepage concepts for trades businesses."}
+  services: {title: "Services and prices: websites from €750 | Clarus Studio", description: "Websites, logos, Google Business Profile, care plans and project videos for trades businesses. Fixed prices from €750, most sites live within a week."}
+  about: {title: "About Igor Gwiżdż, web designer for trades | Clarus Studio", description: "Igor Gwiżdż designs websites for trades businesses, with over five years in creative design, a media design degree and construction experience. English, Dutch and Polish."}
+  contact: {title: "Free website check, contact | Clarus Studio", description: "Request a free website check: a short video with three concrete improvements for your website within 48 hours. Or message on WhatsApp."}
+  privacy: {title: "Privacy policy | Clarus Studio", description: "How Clarus Studio handles the details you send through the contact form, and which services process them."}
+  "404": {title: "Page not found | Clarus Studio", description: "This page could not be found."}
+faqs:
+- q: How long does a website take?
+  a: Most websites are live within one week. We plan everything on day one, you review the complete design within a few days, and the site goes live as soon as you approve it. A site with a new logo and brand takes about two weeks. The fastest projects are the ones where photos and feedback arrive quickly.
+- q: What does it cost, and how do I pay?
+  a: Every project has a fixed price, agreed in writing before we start. You pay half up front and half when you approve the design. No hourly rates and no surprise invoices.
+- q: What do I need to provide?
+  a: Your logo if you have one, photos of your work, and about 20 minutes for a short questionnaire. I write all the text for you.
+- q: What if I have no good photos?
+  a: You get a short guide to taking strong project photos with your phone. Until your photos are ready, I can use a few carefully chosen stock images and replace them later.
+- q: Can I make changes myself later?
+  a: Yes. You can edit text and photos yourself. Prefer not to? On a care plan I make small changes for you, usually within two working days.
+- q: Do I own the website?
+  a: Yes. Once the final invoice is paid, the design and content are yours. You can stay on a care plan or move the site elsewhere at any time.
+- q: Will people find me on Google?
+  a: 'Every site is built for search from day one: fast pages, clear titles and descriptions, and a Google Business Profile so you can appear on Google Maps. Reaching the top spots takes time and reviews, and I show you what helps most.'
+- q: Can you work in Dutch or Polish?
+  a: Yes. I work in English, Dutch and Polish, and can build your site in more than one language.

@@ -1,0 +1,175 @@
+# Polish texts.
+locale: pl_PL
+header: {home: Start, work: Realizacje, services: Usługi, about: O mnie, contact: Kontakt, menu: Menu, close: Zamknij, book: Zamów darmowy audyt strony, city: "Warszawa, działam w całej Europie"}
+footer: {cta: "Sprawmy, by Twoja firma była dobrze widoczna.", book: Zamów darmowy audyt strony, city: "Warszawa, działam w całej Europie.", work: Realizacje, services: Usługi, about: O mnie, contact: Kontakt, privacy: Prywatność}
+labels: {skip: Przejdź do treści, all_work: Wszystkie realizacje, the_client: Klient, the_challenge: Wyzwanie, what_i_did: Co zrobiłem, plan_fits: Pasujący pakiet, compare_plans: Porównaj pakiety, versions: Wersje, next_project: Następny projekt, view_project: Zobacz projekt, client: Projekt dla klienta, brand: Projekt marki, concept: Koncepcja}
+filters: {all: Wszystkie, web: Strony, brand: Logo i marki, concept: Koncepcje}
+plans:
+  one-page: {name: Strona jednostronicowa, price: "3 200 zł"}
+  business: {name: Strona firmowa, price: "5 990 zł"}
+  brand: {name: Strona i marka, price: "7 990 zł"}
+home: {brand_default: Dachy Nowak}
+contact:
+  chips: [[site, Nowa strona], [brand, Logo i identyfikacja], [google, Profil Google], [care, Opieka], [video, Filmy z realizacji]]
+  button: Wyślij zapytanie
+  sending: Wysyłanie…
+about:
+  markets: {en: Dla klientów z całej Europy i zespołów międzynarodowych., nl: Dla klientów w Holandii i Flandrii., pl: Dla klientów w Polsce.}
+seo:
+  home: {title: "Strony internetowe dla firm budowlanych i fachowców | Clarus Studio", description: "Przejrzyste, szybkie strony i identyfikacja wizualna dla firm budowlanych, remontowych i fachowców. Stałe ceny, strona gotowa w tydzień i darmowy audyt."}
+  work: {title: "Realizacje: strony i marki dla prawdziwych firm | Clarus Studio", description: "Strony, logo i identyfikacja wizualna od Clarus Studio dla Leśnego Hrabstwa, Barber Limousine i IQ Media oraz koncepcje stron dla fachowców."}
+  services: {title: "Usługi i ceny: strony od 3 200 zł | Clarus Studio", description: "Strony internetowe, logo, wizytówka Google, opieka i filmy z realizacji dla fachowców. Stałe ceny od 3 200 zł, większość stron gotowa w tydzień."}
+  about: {title: "O mnie: Igor Gwiżdż, projektant stron dla fachowców | Clarus Studio", description: "Igor Gwiżdż projektuje strony dla firm budowlanych: ponad pięć lat w projektowaniu, dyplom z projektowania mediów i doświadczenie na budowie. Polski, angielski, niderlandzki."}
+  contact: {title: "Darmowy audyt strony, kontakt | Clarus Studio", description: "Zamów darmowy audyt strony: w ciągu 48 godzin krótkie wideo z trzema konkretnymi usprawnieniami. Albo napisz na WhatsAppie."}
+  privacy: {title: "Polityka prywatności | Clarus Studio", description: "Jak Clarus Studio przetwarza dane wysłane przez formularz kontaktowy i kto je przetwarza."}
+  "404": {title: "Nie znaleziono strony | Clarus Studio", description: "Nie znaleziono tej strony."}
+faqs:
+  - q: Ile trwa wykonanie strony?
+    a: Większość stron jest gotowa w ciągu tygodnia. Pierwszego dnia wszystko planujemy, w ciągu kilku dni widzisz gotowy projekt, a strona trafia do sieci zaraz po Twojej akceptacji. Strona z nowym logo i identyfikacją zajmuje około dwóch tygodni. Najszybciej idą projekty, w których zdjęcia i uwagi przychodzą bez zwłoki.
+  - q: Ile to kosztuje i jak płacę?
+    a: Każdy projekt ma stałą cenę, ustaloną na piśmie przed startem. Połowę płacisz na początku, połowę po akceptacji projektu. Bez stawek godzinowych i niespodzianek na fakturze.
+  - q: Co muszę przygotować?
+    a: Logo, jeśli je masz, zdjęcia swoich realizacji i około 20 minut na krótką ankietę. Wszystkie teksty piszę za Ciebie.
+  - q: A jeśli nie mam dobrych zdjęć?
+    a: Dostajesz krótki poradnik, jak robić dobre zdjęcia realizacji telefonem. Zanim będą gotowe, mogę użyć kilku starannie dobranych zdjęć stockowych i później je podmienić.
+  - q: Czy mogę później sam wprowadzać zmiany?
+    a: Tak. Teksty i zdjęcia możesz zmieniać samodzielnie. Wolisz tego nie robić? W pakiecie opieki drobne zmiany wprowadzam za Ciebie, zwykle w ciągu dwóch dni roboczych.
+  - q: Czy strona jest moją własnością?
+    a: Tak. Po opłaceniu ostatniej faktury projekt i treści należą do Ciebie. Możesz zostać w pakiecie opieki albo w każdej chwili przenieść stronę gdzie indziej.
+  - q: Czy klienci znajdą mnie w Google?
+    a: Każda strona od pierwszego dnia jest przygotowana pod wyszukiwarkę. Szybko się ładuje, ma czytelne tytuły i opisy oraz wizytówkę w Google, dzięki której pojawisz się w Mapach Google. Najwyższe pozycje wymagają czasu i opinii, a ja pokażę Ci, co pomaga najbardziej.
+  - q: Czy pracujesz po polsku i niderlandzku?
+    a: Tak. Pracuję po polsku, angielsku i niderlandzku i mogę zrobić stronę w kilku językach.
+replace:
+  # Work page
+  "Websites, logos and brand identities for real businesses, plus concept designs for trades. Concepts are always marked as concepts.": "Strony, logo i identyfikacja wizualna dla prawdziwych firm oraz koncepcje stron dla fachowców. Koncepcje są zawsze oznaczone."
+  "Filter projects": "Filtruj projekty"
+  ">Work</h1>": ">Realizacje</h1>"
+  # Services page
+  ">Services</h1>": ">Usługi</h1>"
+  "Everything a trades business needs to be found and trusted online. Fixed prices, and one person to talk to.": "Wszystko, czego firma usługowa potrzebuje, by klienci ją znajdowali i jej ufali. Stałe ceny i jedna osoba do kontaktu."
+  ">Websites<": ">Strony internetowe<"
+  "Fast, clear sites built in Framer, designed for phones first and easy to update.": "Szybkie, przejrzyste strony projektowane najpierw z myślą o telefonie i łatwe do aktualizacji."
+  ">Logo and brand<": ">Logo i identyfikacja<"
+  "A look that works on your van, workwear, quotes and website.": "Wygląd, który działa na busie, odzieży roboczej, wycenach i stronie."
+  ">Google Business Profile<": ">Wizytówka w Google<"
+  "Set up properly, so you appear on Google Maps when people search nearby.": "Dobrze skonfigurowana, żebyś pojawiał się w Mapach Google, gdy ktoś szuka w okolicy."
+  ">Care plans<": ">Pakiety opieki<"
+  "Hosting, updates and small changes, so your site never goes out of date.": "Hosting, aktualizacje i drobne zmiany, by strona nigdy się nie zestarzała."
+  ">Project videos<": ">Filmy z realizacji<"
+  "Short before-and-after films of your jobs for social media and your site.": "Krótkie filmy przed i po z Twoich realizacji do mediów społecznościowych i na stronę."
+  "Ads for people searching for your trade in your area. From spring.": "Reklamy dla osób, które szukają Twojej usługi w okolicy. Od wiosny."
+  ">How a project runs<": ">Jak przebiega projekt<"
+  "Four steps from a first call to a site that brings in work.": "Cztery kroki od pierwszej rozmowy do strony, która przynosi zlecenia."
+  " Keep scrolling to move through them.": " Przewijaj, aby przejść przez nie po kolei."
+  ">20 minutes<": ">20 minut<"
+  ">Free website check<": ">Darmowy audyt strony<"
+  "A short call about your business, then a video with three improvements you can use right away.": "Krótka rozmowa o Twojej firmie, a potem wideo z trzema usprawnieniami, które od razu wykorzystasz."
+  ">Video review<": ">Wideo z oceną<"
+  ">Three improvements<": ">Trzy usprawnienia<"
+  ">No obligation<": ">Bez zobowiązań<"
+  ">Day 1<": ">Dzień 1<"
+  ">Plan and content<": ">Plan i treści<"
+  "A short questionnaire about your services and area. I write the text, you send photos.": "Krótka ankieta o usługach i obszarze działania. Ja piszę teksty, Ty przesyłasz zdjęcia."
+  ">Page plan<": ">Plan strony<"
+  ">Copywriting included<": ">Teksty w cenie<"
+  ">Photo guide<": ">Poradnik zdjęć<"
+  ">Days 2 to 4<": ">Dni 2–4<"
+  ">Your design<": ">Twój projekt<"
+  "You see the complete design for phone and desktop before anything goes live.": "Widzisz cały projekt na telefon i komputer, zanim cokolwiek trafi do sieci."
+  ">Full design<": ">Pełny projekt<"
+  ">Two rounds of changes<": ">Dwie rundy poprawek<"
+  ">Fixed price<": ">Stała cena<"
+  ">Live within a week<": ">Online w tydzień<"
+  ">Launch and care<": ">Start i opieka<"
+  "After your approval the site goes live, Google is set up, and a care plan keeps everything working.": "Po Twojej akceptacji strona startuje, Google jest skonfigurowane, a pakiet opieki dba o resztę."
+  ">Domain and hosting<": ">Domena i hosting<"
+  ">Google profile<": ">Profil Google<"
+  ">Care from €79<": ">Opieka od 340 zł<"
+  "Ready for step one?": "Gotowy na pierwszy krok?"
+  ">Prices<": ">Ceny<"
+  "Fixed and agreed before we start. Half up front, half when you approve the design.": "Stałe i ustalone przed startem. Połowa z góry, połowa po akceptacji projektu."
+  ">One-page site<": ">Strona jednostronicowa<"
+  "For a new business that needs to look professional fast.": "Dla nowej firmy, która musi szybko wyglądać profesjonalnie."
+  "One page built for phones first, a quote form and basic Google setup.": "Jedna strona projektowana najpierw na telefon, formularz wyceny i podstawowa konfiguracja Google."
+  "Start with a free check": "Zacznij od darmowego audytu"
+  ">Most chosen<": ">Najczęściej wybierany<"
+  ">Business site<": ">Strona firmowa<"
+  "For established firms that want more quote requests.": "Dla działających firm, które chcą więcej zapytań o wycenę."
+  "Up to 5 pages with copywriting, a gallery of your jobs, Google Business Profile setup and click-to-call.": "Do 5 podstron z tekstami, galeria realizacji, konfiguracja wizytówki Google i przycisk połączenia."
+  ">Website and brand<": ">Strona i marka<"
+  "For a fresh start with a look that matches your work.": "Na nowy start z wyglądem, który pasuje do Twojej pracy."
+  "Everything in Business site, plus a logo, brand kit, and designs for your van, sign and cards.": "Wszystko ze strony firmowej oraz logo, zestaw identyfikacji i projekty busa, szyldu i wizytówek."
+  "Prices are starting prices. Care plans: €79 a month for hosting, updates and small changes, or €149 a month including Google posts and review requests. Prices are in euro. Based in Poland? You get your quote in złoty.": "Podane ceny są cenami wyjściowymi. Pakiety opieki: 340 zł miesięcznie za hosting, aktualizacje i drobne zmiany albo 640 zł miesięcznie razem z wpisami w Google i prośbami o opinie. Klienci spoza Polski otrzymują wycenę w euro."
+  ">€750<": ">3 200 zł<"
+  ">€1,400<": ">5 990 zł<"
+  ">€1,900<": ">7 990 zł<"
+  ">Questions<": ">Pytania<"
+  "What business owners usually ask before we start.": "O co właściciele firm zwykle pytają przed startem."
+  "Still have a question?": "Masz jeszcze pytanie?"
+  "Send me a message. You get a clear, personal answer within one working day.": "Napisz do mnie. Dostaniesz jasną, osobistą odpowiedź w ciągu jednego dnia roboczego."
+  "Ask your question": "Zadaj pytanie"
+  "Message on WhatsApp": "Napisz na WhatsAppie"
+  "Book a free website check": "Zamów darmowy audyt strony"
+  # About page
+  "I've worked on building sites and in design studios.": "Pracowałem na budowach i w studiach projektowych."
+  "I'm Igor Gwiżdż, a designer with over five years of experience in creative design. I studied media design, then spent over a year working in construction. That's where I saw how much good work gets lost behind weak websites.": "Nazywam się Igor Gwiżdż i od ponad pięciu lat zajmuję się projektowaniem. Studiowałem projektowanie mediów, a potem ponad rok pracowałem w budownictwie. Tam zobaczyłem, ile dobrej roboty ginie przez słabe strony internetowe."
+  "Clarus is Latin for clear. That's the whole idea: a website that shows in seconds why a customer should call you.": "Clarus po łacinie znaczy jasny. Na tym polega cały pomysł: strona, która w kilka sekund pokazuje, dlaczego klient ma do Ciebie zadzwonić."
+  "One designer, three languages": "Jeden projektant, trzy języki"
+  "Talk to me in the language you're most comfortable with. Your website can be in all three.": "Rozmawiaj ze mną w języku, w którym czujesz się najswobodniej. Twoja strona może być we wszystkich trzech."
+  ">Background<": ">Doświadczenie<"
+  "Over five years in creative design": "Ponad pięć lat w projektowaniu"
+  "Websites, branding, graphics and video, for clients and my own projects.": "Strony, identyfikacja wizualna, grafika i wideo, dla klientów i własnych projektów."
+  "Degree in media design": "Dyplom z projektowania mediów"
+  "Mediavormgeving: visual design, branding and interaction.": "Mediavormgeving: projektowanie wizualne, identyfikacja i interakcja."
+  "Internship at Cyberspace Solutions, Malta": "Staż w Cyberspace Solutions na Malcie"
+  "Six months of web and design work for international clients.": "Sześć miesięcy pracy przy stronach i grafice dla klientów z różnych krajów."
+  "Over a year in construction": "Ponad rok w budownictwie"
+  "I know the work, the hours and what your customers ask about.": "Znam tę pracę, godziny i pytania, które zadają Twoi klienci."
+  "Recognised for teaching HTML and CSS": "Wyróżnienie za nauczanie HTML i CSS"
+  "Certified for outstanding work assisting in web development lessons.": "Certyfikat za wyjątkową pracę jako asystent na zajęciach z tworzenia stron."
+  ">How I work<": ">Jak pracuję<"
+  "Clear over clever": "Jasno zamiast efekciarsko"
+  "Every page answers three things fast: what you do, where you work, and how to reach you.": "Każda strona szybko odpowiada na trzy pytania: czym się zajmujesz, gdzie pracujesz i jak się z Tobą skontaktować."
+  ">Fixed prices<": ">Stałe ceny<"
+  "You know the full cost before we start.": "Znasz pełny koszt przed startem."
+  "One person, start to finish": "Jedna osoba od początku do końca"
+  "You talk to the person who designs and builds your site.": "Rozmawiasz z osobą, która projektuje i buduje Twoją stronę."
+  ">Tools<": ">Narzędzia<"
+  "Framer, Figma, Illustrator, VS Code and DaVinci Resolve.": "Framer, Figma, Illustrator, VS Code i DaVinci Resolve."
+  "Igor Gwiżdż, founder of Clarus Studio": "Igor Gwiżdż, założyciel Clarus Studio"
+  'aria-label="Language"': 'aria-label="Język"'
+  # Privacy page
+  ">Privacy policy<": ">Polityka prywatności<"
+  "Last updated 15 December 2026": "Ostatnia aktualizacja: 15 grudnia 2026"
+  "Who is responsible": "Kto odpowiada za dane"
+  "Clarus Studio is run by Igor Gwiżdż, Warsaw, Poland, who is responsible for your data. For anything about your data, email": "Clarus Studio prowadzi Igor Gwiżdż z Warszawy, który jest administratorem Twoich danych. W sprawach dotyczących danych napisz na adres"
+  "What I collect": "Jakie dane zbieram"
+  "When you use the contact form: your name, business name, email address, phone number if you add it, your current website, your message and the services you selected.": "Gdy korzystasz z formularza: imię, nazwę firmy, adres e-mail, numer telefonu, jeśli go podasz, adres obecnej strony, wiadomość i wybrane usługi."
+  "Nothing else is collected through this website. There are no advertising cookies.": "Strona nie zbiera żadnych innych danych. Nie ma reklamowych plików cookie."
+  "Why I use it": "W jakim celu"
+  "Only to reply to your request and, if you want to work together, to prepare a proposal. The legal basis is your consent and the steps you ask for before a possible contract (GDPR, Article 6(1)(a) and (b)).": "Wyłącznie po to, by odpowiedzieć na zapytanie i, jeśli chcesz współpracować, przygotować ofertę. Podstawą prawną jest Twoja zgoda oraz działania podejmowane na Twoje żądanie przed zawarciem umowy (RODO, art. 6 ust. 1 lit. a i b)."
+  "Who else handles it": "Kto jeszcze przetwarza dane"
+  "This website is hosted by Netlify, which also receives the contact form and forwards it to my inbox. Netlify acts as a processor; data may be processed in the United States under the EU Standard Contractual Clauses. Visitor statistics are counted with Umami, without cookies and without storing personal data. Fonts are loaded from this website itself, not from Google.": "Strona jest hostowana przez Netlify, który odbiera też formularz i przekazuje go na moją skrzynkę. Netlify działa jako podmiot przetwarzający; dane mogą być przetwarzane w Stanach Zjednoczonych na podstawie standardowych klauzul umownych UE. Statystyki odwiedzin liczy Umami, bez plików cookie i bez zapisywania danych osobowych. Czcionki ładują się z tej strony, a nie z serwerów Google."
+  "I never sell or share your details for marketing.": "Nigdy nie sprzedaję ani nie udostępniam Twoich danych w celach marketingowych."
+  "How long I keep it": "Jak długo przechowuję dane"
+  "Requests that do not lead to a project are deleted within 12 months. For clients, details are kept as long as the law requires for invoices and contracts.": "Zapytania, które nie prowadzą do współpracy, usuwam w ciągu 12 miesięcy. Dane klientów przechowuję tak długo, jak wymagają tego przepisy dotyczące faktur i umów."
+  "Your rights": "Twoje prawa"
+  "You can ask to see, correct or delete your data, limit or object to its use, or withdraw your consent at any time. Email me and I will reply within 30 days.": "Możesz w każdej chwili poprosić o wgląd, poprawienie lub usunięcie danych, ograniczyć ich przetwarzanie, wnieść sprzeciw lub wycofać zgodę. Napisz do mnie, a odpowiem w ciągu 30 dni."
+  "You can also file a complaint with the Polish data protection authority (Prezes Urzędu Ochrony Danych Osobowych, uodo.gov.pl).": "Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (uodo.gov.pl)."
+  # 404
+  "This page got lost in the fog.": "Ta strona zgubiła się we mgle."
+  "The link may be old, or the page has moved. Everything else is still clear.": "Link może być nieaktualny albo strona została przeniesiona. Wszystko inne jest jasne."
+  ">Back to home<": ">Wróć na start<"
+  "Get a free website check": "Zamów darmowy audyt strony"
+  # shared
+  ">Skip to content<": ">Przejdź do treści<"
+replace_all:
+  'aria-label="Main"': 'aria-label="Menu główne"'
+  'aria-label="Main, pinned"': 'aria-label="Menu główne, przypięte"'
+  'aria-label="Clarus Studio home"': 'aria-label="Clarus Studio, strona główna"'
+  'aria-label="Loading"': 'aria-label="Ładowanie"'
+  '>Clearing the view<': '>Rozjaśniam widok<'
+  'aria-label="Language"': 'aria-label="Język"'
+  'aria-label="Footer"': 'aria-label="Stopka"'
+  'aria-label="Menu"': 'aria-label="Menu"'

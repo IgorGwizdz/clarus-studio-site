@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{ head }}
+<meta name="theme-color" content="#1C1512">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('clarus-loaded')==='1')document.documentElement.classList.add('seen')}catch(e){}</script>
+{% if google_fonts %}<link rel="stylesheet" href="{{ google_fonts }}">{% else %}<link rel="stylesheet" href="{{ fonts }}?v={{ v }}">{% endif %}
+<link rel="stylesheet" href="/css/{{ css }}.css?v={{ v }}">
+{% if preload %}<link rel="preload" as="image" href="{{ preload }}" fetchpriority="high">{% endif %}
+{% if site.umami_id %}<script defer src="https://cloud.umami.is/script.js" data-website-id="{{ site.umami_id }}"></script>{% endif %}
+<script defer src="/js/site.js?v={{ v }}"></script>
+</head>
+<body>
+{{ body }}
+</body>
+</html>

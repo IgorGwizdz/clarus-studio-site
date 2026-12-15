@@ -1,0 +1,29 @@
+# Concept designs on the Work page. Always shown with the label "Concept".
+- id: roofer
+  order: 10
+  image: images/concept-roofer.webp
+  categories: [web, concept]
+  en: {title: "Roofing company, Utrecht", tags: Website, text: "Bold, poster-like type filled with rooftops, and a quote button that keeps turning.", alt: "Concept homepage for a roofing company in Utrecht"}
+  pl: {title: "Firma dekarska, Utrecht", tags: Strona, text: "Wyrazista, plakatowa typografia wypełniona dachami i przycisk wyceny, który stale się obraca.", alt: "Koncepcja strony głównej firmy dekarskiej z Utrechtu"}
+  nl: {title: "Dakdekker, Utrecht", tags: Website, text: "Grote, posterachtige letters gevuld met daken, en een offerteknop die blijft draaien.", alt: "Concept homepage voor een dakdekker in Utrecht"}
+- id: renovation
+  order: 11
+  image: images/concept-renovation.webp
+  categories: [web, concept]
+  en: {title: "Renovation studio, Warsaw", tags: Website, text: "Calm and editorial, like an interior magazine: big serif type and arched photos.", alt: "Concept homepage for a renovation company in Warsaw"}
+  pl: {title: "Firma remontowa, Warszawa", tags: Strona, text: "Spokojnie i elegancko jak magazyn wnętrz: duża szeryfowa typografia i zdjęcia w łukach.", alt: "Koncepcja strony głównej firmy remontowej z Warszawy"}
+  nl: {title: "Renovatiebedrijf, Warschau", tags: Website, text: "Rustig en redactioneel, als een interieurmagazine: grote schreefletters en foto's in bogen.", alt: "Concept homepage voor een renovatiebedrijf in Warschau"}
+- id: electrician
+  order: 12
+  image: images/concept-electrician.webp
+  categories: [web, concept]
+  en: {title: "Electrician, Antwerp", tags: Website, text: "A dark grid of tiles with live circuit lines and a 24/7 call-out.", alt: "Concept homepage for an electrician in Antwerp"}
+  pl: {title: "Elektryk, Antwerpia", tags: Strona, text: "Ciemna siatka kafelków z ruchomymi liniami obwodów i wyróżnionym 24/7.", alt: "Koncepcja strony głównej elektryka z Antwerpii"}
+  nl: {title: "Elektricien, Antwerpen", tags: Website, text: "Een donker raster van tegels met bewegende stroomlijnen en een opvallend 24/7.", alt: "Concept homepage voor een elektricien in Antwerpen"}
+- id: garden
+  order: 13
+  image: images/concept-garden.webp
+  categories: [web, concept]
+  en: {title: "Garden design, Rotterdam", tags: Website, text: "Full-screen landscape, soft serif type and a slow band of the four seasons.", alt: "Concept homepage for a garden designer in Rotterdam"}
+  pl: {title: "Projektowanie ogrodów, Rotterdam", tags: Strona, text: "Krajobraz na cały ekran, miękka szeryfowa typografia i powolny pas czterech pór roku.", alt: "Koncepcja strony głównej projektanta ogrodów z Rotterdamu"}
+  nl: {title: "Tuinontwerp, Rotterdam", tags: Website, text: "Landschap over het hele scherm, zachte schreefletters en een trage band met de vier seizoenen.", alt: "Concept homepage voor een tuinontwerper in Rotterdam"}

@@ -1,0 +1,35 @@
+# HOW TO ADD A PROJECT
+# 1. Copy this file, name it after the project (e.g. dakwerken-jansen.yaml), and remove ".txt".
+# 2. Put the images in static/images/ (WebP or JPG, about 1600 px wide).
+# 3. Fill in the fields. Leave a language out and the English text is used.
+# 4. Commit to GitHub. Netlify publishes the card, the project page and the filters by itself.
+slug: dakwerken-jansen          # the web address: /work/dakwerken-jansen/
+order: 4                        # position on the Work page (lower comes first)
+kind: client                    # client or brand
+categories: [web, brand]        # web, brand (filters on the Work page)
+name: Dakwerken Jansen
+plan: business                  # one-page, business or brand (see i18n files)
+card_image: images/jansen-card.webp
+card_fit: cover                 # cover fills the frame, contain shows the whole image
+card_bg: "#2A1F1A"
+hero: images/jansen-hero.webp
+hero_fit: cover
+hero_bg: "#1C1512"
+link: https://example.com       # live website, or leave empty
+gallery:                        # optional, square images
+  - {src: images/jansen-logo.webp, bg: "#1C1512"}
+en:
+  card_tags: Website, logo
+  card_text: One sentence for the card on the Work page.
+  intro: One or two sentences under the title.
+  meta: [[Client, Dakwerken Jansen], [Location, Utrecht], [Work, Website and logo], [Language, Dutch]]
+  client: Who the client is and what they do.
+  challenge: What had to be solved.
+  did: [First thing you did., Second thing., Third thing.]
+  plan_text: Why this plan fits.
+  hero_alt: Describe the main image.
+  gallery_alt: [Describe the gallery image.]
+  link_label: Visit the website
+pl:
+  card_tags: Strona, logo
+  card_text: ...

@@ -1,0 +1,56 @@
+<div class="cc" style="font-family: 'Archivo', system-ui, sans-serif; color: #EFE6DC; background: #1C1512; font-size: 17px; line-height: 1.65; overflow-x: clip">
+<a class="skip" href="#main">Skip to content</a>
+{{ part('Loader') }}
+{{ part('Header', active='about') }}
+
+<section id="main" class="wrap pti pb" style="max-width: 1320px; margin: 0 auto; padding: 180px 48px 360px; display: flex; flex-wrap: wrap; gap: 80px 96px; align-items: flex-end">
+<div style="flex: 3 1 520px; min-width: 0">
+<h1 class="in" style="margin: 0 0 56px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: clamp(44px, 6vw, 92px); line-height: 0.98; letter-spacing: -0.035em">I've worked on building sites and in design studios.</h1>
+<p class="in" style="animation-delay: 0.2s; margin: 0 0 20px; font-size: 19px; color: #D8CCC0; max-width: 32em">I'm Igor Gwiżdż, a designer with over five years of experience in creative design. I studied media design, then spent over a year working in construction. That's where I saw how much good work gets lost behind weak websites.</p>
+<p class="in" style="animation-delay: 0.3s; margin: 0; font-size: 19px; color: #D8CCC0; max-width: 32em">Clarus is Latin for clear. That's the whole idea: a website that shows in seconds why a customer should call you.</p>
+</div>
+<img class="in" src="{{ asset("8097534615206fd187d32f3f578dde60") }}" alt="Igor Gwiżdż, founder of Clarus Studio" style="animation-delay: 0.35s; flex: 2 1 320px; min-width: 0; max-width: 460px; aspect-ratio: 3 / 4; background: #2A1F1A; border-radius: 4px; object-fit: cover; display: block; width: 100%">
+</section>
+
+<section class="wrap" style="max-width: 1320px; margin: 0 auto; padding: 0 48px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 48px">
+<h2 style="margin: 0; font-family: 'Syne', sans-serif; font-weight: 600; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.035em; max-width: 12em">One designer, three languages</h2>
+<p style="margin: 0; color: #B3A396; max-width: 26em">Talk to me in the language you're most comfortable with. Your website can be in all three.</p>
+</div>
+<div class="rv cardm" style="position: relative; overflow: hidden; border-radius: 22px; background: #2A1F1A; border: 1px solid rgba(239,230,220,0.08); padding: 56px; display: flex; flex-direction: column; gap: 56px; min-height: 420px; box-sizing: border-box">
+<div aria-hidden="true" style="position: absolute; right: -120px; top: -160px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(110,53,224,0.32), rgba(110,53,224,0) 70%); pointer-events: none"></div>
+<div role="group" aria-label="Language" style="position: relative; display: flex; flex-wrap: wrap; gap: 10px">
+{% for l in langs %}
+<button type="button" data-greet="{{ l.id }}" data-text="{{ l.greeting }}" data-market="{{ l.market }}" aria-pressed="{{ l.pressed }}" style="min-height: 44px; padding: 10px 22px; border-radius: 999px; cursor: pointer; font: 500 16px 'Archivo', sans-serif; background: {{ l.bg }}; color: {{ l.fg }}; border: 1px solid {{ l.border }}; transition: background-color 0.35s, color 0.35s, border-color 0.35s">{{ l.label }}</button>
+{% endfor %}
+</div>
+<p data-greeting class="{{ swap }}" lang="{{ code }}" style="position: relative; margin: 0; font-family: 'Syne', sans-serif; font-weight: 500; font-size: clamp(26px, 3vw, 44px); line-height: 1.2; letter-spacing: -0.025em; max-width: 22em; min-height: 3.6em">{{ greeting }}</p>
+<p style="position: relative; margin: 0; padding-top: 24px; border-top: 1px solid rgba(239,230,220,0.12); color: #B3A396; font-size: 15px"><span data-market>{{ market }}</span></p>
+</div>
+</section>
+
+<section class="wrap pt pb" style="max-width: 1320px; margin: 0 auto; padding: 360px 48px; display: flex; flex-wrap: wrap; gap: 96px">
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 class="rv" style="margin: 0 0 64px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.05; letter-spacing: -0.035em">Background</h2>
+<div style="display: flex; flex-direction: column; gap: 40px">
+<div class="rv"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 17px">Over five years in creative design</h3><p style="margin: 0; color: #B3A396">Websites, branding, graphics and video, for clients and my own projects.</p></div>
+<div class="rv"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 17px">Degree in media design</h3><p style="margin: 0; color: #B3A396">Mediavormgeving: visual design, branding and interaction.</p></div>
+<div class="rv"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 17px">Internship at Cyberspace Solutions, Malta</h3><p style="margin: 0; color: #B3A396">Six months of web and design work for international clients.</p></div>
+<div class="rv"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 17px">Over a year in construction</h3><p style="margin: 0; color: #B3A396">I know the work, the hours and what your customers ask about.</p></div>
+<div class="rv"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 17px">Recognised for teaching HTML and CSS</h3><p style="margin: 0; color: #B3A396">Certified for outstanding work assisting in web development lessons.</p></div>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 class="rv" style="margin: 0 0 64px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.05; letter-spacing: -0.035em">How I work</h2>
+<div style="display: flex; flex-direction: column; gap: 40px">
+<div class="rv2"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 17px">Clear over clever</h3><p style="margin: 0; color: #B3A396">Every page answers three things fast: what you do, where you work, and how to reach you.</p></div>
+<div class="rv2"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 17px">Fixed prices</h3><p style="margin: 0; color: #B3A396">You know the full cost before we start.</p></div>
+<div class="rv2"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 17px">One person, start to finish</h3><p style="margin: 0; color: #B3A396">You talk to the person who designs and builds your site.</p></div>
+<div class="rv2"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 17px">Tools</h3><p style="margin: 0; color: #B3A396">Framer, Figma, Illustrator, VS Code and DaVinci Resolve.</p></div>
+</div>
+</div>
+</section>
+
+{{ part('Cursor') }}
+{{ part('Footer') }}
+</div>

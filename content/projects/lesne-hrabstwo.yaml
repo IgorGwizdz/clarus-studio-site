@@ -1,0 +1,38 @@
+slug: lesne-hrabstwo
+order: 1
+kind: client
+categories: [web, brand]
+name: Leśne Hrabstwo
+plan: brand
+card_image: images/lesne-home.webp
+card_fit: cover
+card_bg: "#2A1F1A"
+hero: images/lesne-home.webp
+hero_fit: cover
+hero_bg: "#2A1F1A"
+link: https://lesnehrabstwo.pl
+gallery: []
+en:
+  title: "Leśne Hrabstwo: website and logo for a guesthouse"
+  card_tags: Website, logo
+  card_text: A forest guesthouse at the foot of the Karkonosze. A calm identity and a site that sells rest before rooms.
+  intro: A quiet guesthouse in the forest at the foot of the Karkonosze mountains. Logo, visual identity and website.
+  meta: [[Client, Leśne Hrabstwo guesthouse], [Location, "Piechowice, Poland"], [Work, "Logo, identity, website"], [Language, Polish]]
+  client: Leśne Hrabstwo is a small guesthouse in Piechowice, at the foot of the Karkonosze, the Giant Mountains in south-west Poland. It has four rooms with private bathrooms and a family room with space for children. Guests share a kitchen and can use a sauna, a jacuzzi, a wood-fired hot tub and a fireplace, with mountain trails starting close by. Most guests are couples and families looking for a slow weekend away.
+  challenge: A guesthouse sells a feeling before it sells a room. The site had to make people feel the calm of the place within seconds, then answer the practical questions quickly. What are the rooms like, what is included, what is there to do nearby, and how do you get in touch?
+  did: [A logo and visual identity drawn from the forest setting, calm and warm rather than corporate., "A Polish website built around one promise: rest, slow down and stay a while.", Clear sections for the rooms, the extras and the surrounding area, each led by photos of the house., Contact details and social media links that are easy to find on a phone.]
+  plan_text: A logo, a brand kit and a multi-page site with copywriting, delivered together. The right fit for a business that sells through how it looks and feels, and needs everything to match from day one.
+  hero_alt: Homepage of lesnehrabstwo.pl with the name over a view of the Karkonosze
+  link_label: Visit lesnehrabstwo.pl
+pl:
+  title: "Leśne Hrabstwo: strona i logo dla pensjonatu"
+  card_tags: Strona, logo
+  card_text: Leśny pensjonat u stóp Karkonoszy. Spokojna identyfikacja i strona, która najpierw sprzedaje odpoczynek, a dopiero potem pokoje.
+  intro: Cichy pensjonat w lesie u stóp Karkonoszy. Logo, identyfikacja wizualna i strona internetowa.
+  meta: [[Klient, Pensjonat Leśne Hrabstwo], [Lokalizacja, Piechowice], [Zakres, "Logo, identyfikacja, strona"], [Język, polski]]
+  client: Leśne Hrabstwo to mały pensjonat w Piechowicach, u stóp Karkonoszy. Ma cztery pokoje z łazienkami i pokój rodzinny z miejscem dla dzieci. Goście korzystają ze wspólnej kuchni, sauny, jacuzzi, balii opalanej drewnem i kominka, a górskie szlaki zaczynają się tuż obok. Przyjeżdżają głównie pary i rodziny, które szukają spokojnego weekendu.
+  challenge: Pensjonat najpierw sprzedaje nastrój, a dopiero potem pokój. Strona miała w kilka sekund oddać spokój tego miejsca, a potem szybko odpowiedzieć na praktyczne pytania. Jakie są pokoje, co jest w cenie, co robić w okolicy i jak się skontaktować?
+  did: [Logo i identyfikacja inspirowane lasem, spokojne i ciepłe, bez korporacyjnego chłodu., "Polska strona zbudowana wokół jednej obietnicy: odpocznij, zwolnij i zostań na chwilę.", Czytelne sekcje o pokojach, dodatkach i okolicy, każda otwierana zdjęciami domu., Dane kontaktowe i linki do mediów społecznościowych łatwe do znalezienia na telefonie.]
+  plan_text: Logo, zestaw identyfikacji i rozbudowana strona z tekstami, wszystko naraz. Najlepszy wybór dla firmy, która sprzedaje wyglądem i nastrojem i od pierwszego dnia potrzebuje spójności.
+  hero_alt: Strona główna lesnehrabstwo.pl z nazwą na tle widoku na Karkonosze
+  link_label: Zobacz lesnehrabstwo.pl

@@ -1,0 +1,42 @@
+slug: barber-limousine
+order: 2
+kind: client
+categories: [brand]
+name: Barber Limousine
+plan: brand
+card_image: images/barber-van.webp
+card_fit: cover
+card_bg: "#1C1512"
+hero: images/barber-van.webp
+hero_fit: cover
+hero_bg: "#1C1512"
+link: ""
+gallery:
+  - {src: images/barber-logo-gold.webp, bg: "#544A2E"}
+  - {src: images/barber-logo-color.webp, bg: "#716F65"}
+  - {src: images/barber-wordmark-gold.webp, bg: "#544A2E"}
+  - {src: images/barber-wordmark-dark.webp, bg: "#716F65"}
+en:
+  title: "Barber Limousine: logo and van lettering for a mobile barber"
+  card_tags: Logo, van lettering
+  card_text: A barber who works from his own van in Haarlem. A logo that reads from across the street.
+  intro: A barber who cuts hair in his own van, based in Haarlem. Logo, brand versions and vehicle lettering.
+  meta: [[Client, Barber Limousine], [Location, "Haarlem, the Netherlands"], [Work, "Logo, brand versions, van lettering"], [Language, Dutch]]
+  client: Barber Limousine is a working barber business that comes to the customer. The barber cuts and styles from a fully fitted van and is based in Haarlem, in the Netherlands.
+  challenge: For a mobile barber, the van is the shop and the billboard at the same time. The logo had to be recognisable from across the street and work in a single colour as vinyl lettering. It also had to feel premium enough to carry the name Limousine.
+  did: ["A logo that frames the wordmark with the tools of the trade: the barber pole, scissors and a straight razor.", A simpler wordmark for small sizes, social media and printed matter., "Colour versions: gold on olive, black on stone, and a full-colour version with the red and blue barber pole.", One-colour gold vinyl lettering for the side window of the van.]
+  plan_text: Includes designs for a van, sign and business cards, so it covers this whole project. Next step would be a site with online booking, so customers can reserve a slot at the van, plus a care plan with Google posts and review requests.
+  hero_alt: Barber Limousine van with the gold logo on its side window, parked on a street in Haarlem
+  gallery_alt: [Barber Limousine logo in gold on olive, Full-colour logo with the red and blue barber pole, Wordmark in gold on olive, Wordmark in black on stone]
+pl:
+  title: "Barber Limousine: logo i oklejenie busa dla mobilnego barbera"
+  card_tags: Logo, oklejenie busa
+  card_text: Barber, który pracuje we własnym busie w Haarlemie. Logo czytelne z drugiej strony ulicy.
+  intro: Barber, który strzyże we własnym busie, z bazą w Haarlemie. Logo, wersje znaku i oklejenie pojazdu.
+  meta: [[Klient, Barber Limousine], [Lokalizacja, "Haarlem, Holandia"], [Zakres, "Logo, wersje znaku, oklejenie busa"], [Język, niderlandzki]]
+  client: Barber Limousine to działający zakład fryzjerski, który przyjeżdża do klienta. Barber strzyże i układa włosy w w pełni wyposażonym busie, a bazę ma w Haarlemie w Holandii.
+  challenge: Dla mobilnego barbera bus jest jednocześnie salonem i billboardem. Logo musiało być rozpoznawalne z drugiej strony ulicy i działać w jednym kolorze jako folia. Do tego musiało wyglądać na tyle ekskluzywnie, by pasować do nazwy Limousine.
+  did: ["Logo, które otacza nazwę narzędziami fachu: słupkiem barberskim, nożyczkami i brzytwą.", Prostsza wersja z samą nazwą do małych rozmiarów, mediów społecznościowych i druku., "Wersje kolorystyczne: złoto na oliwce, czerń na kamieniu i pełny kolor z czerwono-niebieskim słupkiem.", Jednokolorowe złote oklejenie bocznej szyby busa.]
+  plan_text: Obejmuje projekty oklejenia busa, szyldu i wizytówek, więc pokrywa cały ten projekt. Kolejny krok to strona z rezerwacją online, by klienci mogli zarezerwować termin w busie, oraz pakiet opieki z wpisami w Google i prośbami o opinie.
+  hero_alt: Bus Barber Limousine ze złotym logo na bocznej szybie, zaparkowany na ulicy w Haarlemie
+  gallery_alt: [Logo Barber Limousine w złocie na oliwce, Pełnokolorowe logo z czerwono-niebieskim słupkiem, Sama nazwa w złocie na oliwce, Sama nazwa w czerni na kamieniu]

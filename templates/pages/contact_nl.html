@@ -1,0 +1,70 @@
+<div class="cc" style="font-family: 'Archivo', system-ui, sans-serif; color: #EFE6DC; background: #1C1512; font-size: 17px; line-height: 1.65; overflow-x: clip">
+<a class="skip" href="#main">Naar de inhoud</a>
+{{ part('Loader') }}
+{{ part('Header', active='contact', lang='nl') }}
+
+<section id="main" class="wrap pti pb" style="max-width: 1320px; margin: 0 auto; padding: 180px 48px 360px">
+<h1 class="in" style="margin: 0 0 120px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: clamp(44px, 6.6vw, 104px); line-height: 0.96; letter-spacing: -0.035em; max-width: 10em">Vraag je gratis websitecheck aan</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 96px">
+<div class="in" style="animation-delay: 0.2s; flex: 1 1 320px; min-width: 0">
+<p style="margin: 0 0 56px; font-size: 19px; color: #D8CCC0; max-width: 26em">Vertel me iets over je bedrijf. Binnen 48 uur krijg je een korte video met drie concrete verbeteringen, of je me nu inhuurt of niet.</p>
+<h2 style="margin: 0 0 20px; font-weight: 500; font-size: 17px">Wat er daarna gebeurt</h2>
+<ol style="margin: 0 0 72px; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; color: #B3A396">
+<li>Je ontvangt je websitecheck-video.</li>
+<li>Bevallen de ideeën, dan plannen we een gesprek van 20 minuten.</li>
+<li>Je krijgt dezelfde dag een voorstel met een vaste prijs.</li>
+</ol>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0"><span style="display: block; font-size: 14px; color: #B3A396">E-mail</span><a href="{{ mailto }}">{{ email }}</a></p>
+<p style="margin: 0"><span style="display: block; font-size: 14px; color: #B3A396">WhatsApp</span><a href="https://wa.me/{{ site.whatsapp }}">{{ site.whatsapp_label }}</a></p>
+<p style="margin: 0"><span style="display: block; font-size: 14px; color: #B3A396">Liever praten?</span><a class="trk-book" href="{{ site.booking_url }}" target="_blank" rel="noopener" data-umami-event="booking-click">Plan een gesprek van 20 minuten</a></p>
+<p style="margin: 0"><span style="display: block; font-size: 14px; color: #B3A396">Studio</span>Warschau, actief in heel Europa</p>
+</div>
+</div>
+
+<div class="in" style="animation-delay: 0.35s; flex: 1.4 1 480px; min-width: 0">
+<div data-form-wrap>
+<form name="contact" method="POST" action="{{ url('contact') }}?sent=1" data-netlify="true" netlify-honeypot="_honey" data-contact-form style="position: relative; display: flex; flex-direction: column; gap: 40px">
+<fieldset style="border: 0; padding: 0; margin: 0">
+<legend style="font-size: 14px; color: #B3A396; margin-bottom: 12px">Ik heb interesse in</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+{% for s in services %}
+<button class="btn" type="button" data-chip="{{ s.id }}" aria-pressed="{{ s.pressed }}" style="border: 1px solid {{ s.border }}; background: {{ s.bg }}; color: {{ s.fg }}; font: 400 15px 'Archivo', sans-serif; padding: 10px 18px; min-height: 44px; border-radius: 999px; cursor: pointer">{{ s.label }}</button>
+{% endfor %}
+</div>
+</fieldset>
+<div style="display: flex; flex-wrap: wrap; gap: 40px">
+<label style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: #B3A396">Je naam<input type="text" name="name" autocomplete="name" required style="font: 400 20px 'Archivo', sans-serif; padding: 10px 0; border: 0; border-bottom: 1px solid #EFE6DC; border-radius: 0; background: transparent; color: #EFE6DC"></label>
+<label style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: #B3A396">Bedrijfsnaam<input type="text" name="business" autocomplete="organization" style="font: 400 20px 'Archivo', sans-serif; padding: 10px 0; border: 0; border-bottom: 1px solid #EFE6DC; border-radius: 0; background: transparent; color: #EFE6DC"></label>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px">
+<label style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: #B3A396">E-mail<input type="email" name="email" autocomplete="email" required style="font: 400 20px 'Archivo', sans-serif; padding: 10px 0; border: 0; border-bottom: 1px solid #EFE6DC; border-radius: 0; background: transparent; color: #EFE6DC"></label>
+<label style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: #B3A396">Huidige website (optioneel)<input type="url" name="website" placeholder="https://" style="font: 400 20px 'Archivo', sans-serif; padding: 10px 0; border: 0; border-bottom: 1px solid #EFE6DC; border-radius: 0; background: transparent; color: #EFE6DC"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: #B3A396">Nog iets wat ik moet weten?<textarea name="message" rows="3" style="font: 400 20px 'Archivo', sans-serif; padding: 10px 0; border: 0; border-bottom: 1px solid #EFE6DC; border-radius: 0; background: transparent; color: #EFE6DC; resize: vertical"></textarea></label>
+<input type="hidden" name="form-name" value="contact">
+<input type="hidden" name="language" value="{{ lang }}">
+<input type="hidden" name="interested_in" value="{{ default_services }}">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0">
+<label style="display: flex; gap: 14px; align-items: flex-start; font-size: 14px; color: #B3A396; max-width: 40em; cursor: pointer"><input type="checkbox" name="consent" value="yes" required style="flex: none; width: 20px; height: 20px; margin: 2px 0 0; accent-color: #6E35E0">Ik ga ermee akkoord dat Clarus Studio deze gegevens gebruikt om op mijn aanvraag te reageren, zoals beschreven in het <a href="{{ url('privacy') }}">privacybeleid</a>.</label>
+<button class="btn" type="submit" style="align-self: flex-start; border: 0; background: #6E35E0; color: #FFFFFF; font: 500 17px 'Archivo', sans-serif; padding: 20px 34px; min-height: 56px; border-radius: 999px; cursor: pointer"><span data-btn-label data-sending="{{ sending_label }}">{{ btn_label }}</span></button>
+<div data-failed hidden>
+<p role="alert" style="margin: 0; padding: 18px 20px; border: 1px solid rgba(160,124,242,0.5); border-radius: 12px; color: #EFE6DC; max-width: 40em">Je aanvraag is niet verzonden. Probeer het opnieuw, of mail me op <a href="{{ mailto }}">{{ email }}</a> of stuur een WhatsApp naar <a href="https://wa.me/{{ site.whatsapp }}">{{ site.whatsapp_label }}</a>.</p>
+</div>
+
+</form>
+</div>
+<div data-sent hidden>
+<div role="status">
+<p style="margin: 0 0 16px; font-family: 'Syne', sans-serif; font-weight: 600; font-size: 48px; line-height: 1; letter-spacing: -0.035em">Aanvraag verzonden</p>
+<p style="margin: 0 0 28px; color: #B3A396; max-width: 28em">Bedankt. Je websitecheck-video komt binnen 48 uur. Bekijk intussen recent werk.</p>
+<a href="{{ url('work') }}" style="text-underline-offset: 6px; text-decoration-thickness: 1px">Bekijk recent werk</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+{{ part('Cursor') }}
+{{ part('Footer', lang='nl', show_cta=false) }}
+</div>

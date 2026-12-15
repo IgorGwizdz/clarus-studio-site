@@ -1,0 +1,27 @@
+# Dutch texts. Only the home and contact pages are translated so far;
+# other pages link to the English version until their Dutch copy is added.
+locale: nl_NL
+header: {home: Home, work: Werk, services: Diensten, about: Over mij, contact: Contact, menu: Menu, close: Sluiten, book: Vraag een gratis websitecheck aan, city: "Warschau, actief in heel Europa"}
+footer: {cta: "Laten we je bedrijf goed zichtbaar maken.", book: Vraag een gratis websitecheck aan, city: "Warschau, actief in heel Europa.", work: Werk, services: Diensten, about: Over mij, contact: Contact, privacy: Privacy}
+labels: {skip: Naar de inhoud, all_work: Al het werk, the_client: De klant, the_challenge: De uitdaging, what_i_did: Wat ik deed, plan_fits: Het pakket dat past, compare_plans: Vergelijk de pakketten, versions: Versies, next_project: Volgend project, view_project: Bekijk project, client: Klantproject, brand: Merkproject, concept: Concept}
+filters: {all: Al het werk, web: Websites, brand: Logo's en merken, concept: Concepten}
+plans:
+  one-page: {name: Website van één pagina, price: "€750"}
+  business: {name: Bedrijfswebsite, price: "€1.400"}
+  brand: {name: Website en huisstijl, price: "€1.900"}
+home: {brand_default: Brouwer Dakwerken}
+contact:
+  chips: [[site, Nieuwe website], [brand, Logo en huisstijl], [google, Google-profiel], [care, Onderhoud], [video, Projectvideo’s]]
+  button: Vraag mijn gratis check aan
+  sending: Verzenden…
+seo:
+  home: {title: "Websites voor bouwbedrijven en vakmensen | Clarus Studio", description: "Heldere, snelle websites en huisstijlen voor bouwbedrijven, renovatiebedrijven en vakmensen. Vaste prijzen, binnen een week live en een gratis websitecheck."}
+  contact: {title: "Gratis websitecheck, contact | Clarus Studio", description: "Vraag een gratis websitecheck aan: binnen 48 uur een korte video met drie concrete verbeteringen voor je website. Of stuur een WhatsApp."}
+replace_all:
+  'aria-label="Main"': 'aria-label="Hoofdmenu"'
+  'aria-label="Main, pinned"': 'aria-label="Hoofdmenu, vastgezet"'
+  'aria-label="Clarus Studio home"': 'aria-label="Clarus Studio, home"'
+  'aria-label="Loading"': 'aria-label="Laden"'
+  '>Clearing the view<': '>Het zicht wordt helder<'
+  'aria-label="Language"': 'aria-label="Taal"'
+  'aria-label="Footer"': 'aria-label="Voettekst"'
