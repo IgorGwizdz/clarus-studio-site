@@ -54,12 +54,12 @@
     setTimeout(function () { finish(false); }, 8000);
   })();
 
-  /* ---------- Custom cursor and smooth wheel: computers with a mouse only ---------- */
+  /* ---------- Custom cursor: computers with a mouse only ---------- */
   (function () {
     var ring = $('[data-ref=ringRef]:not(circle)'), dot = $('[data-ref=dotRef]');
     if (!ring || !dot || !mq('(pointer: fine) and (hover: hover)') || window.innerWidth <= 1024) return;
     document.documentElement.classList.add('cc-on');
-    var pos = { x: -100, y: -100 }, rp = { x: -100, y: -100 }, scale = 1, hover = false, down = false, sy = 0, ty = 0, smooth = false;
+    var pos = { x: -100, y: -100 }, rp = { x: -100, y: -100 }, scale = 1, hover = false, down = false;
     window.addEventListener('mousemove', function (e) { pos = { x: e.clientX, y: e.clientY }; ring.style.opacity = '1'; dot.style.opacity = hover ? '0' : '1'; });
     window.addEventListener('mouseover', function (e) {
       hover = !!(e.target.closest && e.target.closest('a, button, input, textarea, select, label, [role=button]'));
@@ -68,25 +68,8 @@
     window.addEventListener('mousedown', function () { down = true; });
     window.addEventListener('mouseup', function () { down = false; });
     document.addEventListener('mouseleave', function () { ring.style.opacity = '0'; dot.style.opacity = '0'; });
-    if (!REDUCE) {
-      window.addEventListener('wheel', function (e) {
-        if (e.ctrlKey || e.defaultPrevented) return;
-        if (e.target.closest && e.target.closest('textarea, select, [data-native-scroll], [data-menu]')) return;
-        e.preventDefault();
-        var max = document.documentElement.scrollHeight - window.innerHeight;
-        if (!smooth) { sy = window.scrollY; ty = window.scrollY; }
-        ty = Math.max(0, Math.min(max, ty + (e.deltaMode === 1 ? e.deltaY * 40 : e.deltaY)));
-        smooth = true;
-      }, { passive: false });
-      window.addEventListener('scroll', function () { if (!smooth) { sy = window.scrollY; ty = window.scrollY; } }, { passive: true });
-    }
     (function tick() {
       requestAnimationFrame(tick);
-      if (smooth) {
-        sy += (ty - sy) * 0.09;
-        if (Math.abs(ty - sy) < 0.5) { sy = ty; smooth = false; }
-        window.scrollTo(0, sy);
-      }
       rp.x += (pos.x - rp.x) * 0.16; rp.y += (pos.y - rp.y) * 0.16;
       scale += ((down ? 0.75 : hover ? 1.7 : 1) - scale) * 0.2;
       ring.style.transform = 'translate3d(' + rp.x.toFixed(1) + 'px,' + rp.y.toFixed(1) + 'px,0) scale(' + scale.toFixed(3) + ')';
