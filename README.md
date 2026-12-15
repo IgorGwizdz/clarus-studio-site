@@ -5,7 +5,7 @@ Netlify builds it from this repository with `python3 build.py` on every change.
 
 ## Change a setting
 Edit `site.yaml`: domain (`site_url`), email, WhatsApp, booking link, Umami ID. Commit, and the site updates in about a minute.
-
+ 
 ## Add a project
 1. Upload the images to `static/images/` (WebP or JPG, about 1600 px wide).
 2. In `content/projects/`, copy `_TEMPLATE.yaml.txt` to `your-project.yaml` and fill it in.
