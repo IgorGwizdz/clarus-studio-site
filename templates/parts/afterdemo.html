@@ -1,0 +1,36 @@
+{#- "With Clarus" side of the comparison on the home pages: an example client site, deliberately unlike the Clarus look -#}
+{%- set D = {
+  'en': {'nav1': 'Repairs', 'nav2': 'New roofs', 'phone': '030 123 4567', 'area': 'Utrecht and surroundings', 'h': 'Roof leaking? Fixed this week.', 'sub': 'Repairs, new roofs and gutters. Free quote within 24 hours.', 'b1': 'Get a free quote', 'b2': 'Call 030 123 4567', 't1': 'Quote in 24 hours', 't2': '10-year guarantee', 't3': 'Fixed prices', 'slot': 'Next free visit', 'when': 'Thursday, 9:00'},
+  'pl': {'nav1': 'Naprawy', 'nav2': 'Nowe dachy', 'phone': '22 123 45 67', 'area': 'Warszawa i okolice', 'h': 'Cieknie dach? Naprawimy w tym tygodniu.', 'sub': 'Naprawy, nowe dachy i rynny. Darmowa wycena w 24 godziny.', 'b1': 'Darmowa wycena', 'b2': 'Zadzwoń 22 123 45 67', 't1': 'Wycena w 24 godziny', 't2': '10 lat gwarancji', 't3': 'Stałe ceny', 'slot': 'Najbliższy wolny termin', 'when': 'Czwartek, 9:00'},
+  'nl': {'nav1': 'Reparaties', 'nav2': 'Nieuwe daken', 'phone': '030 123 4567', 'area': 'Utrecht en omgeving', 'h': 'Lekkend dak? Deze week opgelost.', 'sub': 'Reparaties, nieuwe daken en dakgoten. Gratis offerte binnen 24 uur.', 'b1': 'Gratis offerte', 'b2': 'Bel 030 123 4567', 't1': 'Offerte binnen 24 uur', 't2': '10 jaar garantie', 't3': 'Vaste prijzen', 'slot': 'Eerstvolgende vrije afspraak', 'when': 'Donderdag 9:00'},
+}[lang] -%}
+<div class="aft" style="position: absolute; inset: 0; clip-path: inset(0 0 0 {{pos}}%); background: #FFFFFF; color: #0E2233">
+<div class="apad" style="position: relative; height: 100%; box-sizing: border-box; padding: 26px 36px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px">
+<span class="abrand" style="display: flex; align-items: center; gap: 9px; font-family: 'Bricolage Grotesque', 'Archivo', sans-serif; font-weight: 800; font-size: 22px; letter-spacing: -0.02em"><svg width="24" height="20" viewBox="0 0 24 20" aria-hidden="true"><path d="M2 10L12 2l10 8" fill="none" stroke="#FF5B22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10v8h12v-8" fill="none" stroke="#0E2233" stroke-width="2.4" stroke-linejoin="round"/></svg><span data-brand>{{ brand }}</span></span>
+<span class="ahide" style="display: flex; align-items: center; gap: 20px; font-size: 13px; font-weight: 500; color: #4F6475"><span>{{ D.nav1 }}</span><span>{{ D.nav2 }}</span><span style="background: #0E2233; color: #FFFFFF; border-radius: 8px; padding: 8px 14px">{{ D.phone }}</span></span>
+</div>
+<div class="agrid" style="flex: 1; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center; min-height: 0">
+<div>
+<span style="display: inline-flex; align-items: center; gap: 8px; margin-bottom: 14px; padding: 6px 12px; border-radius: 8px; background: #EDF3F7; font-size: 13px; font-weight: 500; color: #33495A"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1FA463"></span>{{ D.area }}</span>
+<p class="ah" style="margin: 0 0 12px; font-family: 'Bricolage Grotesque', 'Archivo', sans-serif; font-weight: 800; font-size: 46px; line-height: 1.0; letter-spacing: -0.03em; max-width: 9.5em">{{ D.h }}</p>
+<p style="margin: 0 0 22px; color: #4F6475; max-width: 26em">{{ D.sub }}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px">
+<span class="abtn" style="background: #FF5B22; color: #FFFFFF; padding: 13px 22px; border-radius: 10px; font-weight: 600">{{ D.b1 }}</span>
+<span class="abtn" style="border: 1.5px solid #0E2233; color: #0E2233; padding: 12px 20px; border-radius: 10px; font-weight: 500">{{ D.b2 }}</span>
+</div>
+<div class="ahide" style="display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13px; font-weight: 500; color: #33495A">{% for t in [D.t1, D.t2, D.t3] %}<span style="display: inline-flex; align-items: center; gap: 6px"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="#1FA463" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{{ t }}</span>{% endfor %}</div>
+</div>
+<div class="ahide" aria-hidden="true" style="position: relative; height: 100%; max-height: 330px; min-height: 220px; border-radius: 18px; overflow: hidden; background: linear-gradient(180deg, #BFDDF0 0%, #E3F0F8 70%, #CFE3C4 70%, #B9D6A9 100%)">
+<span style="position: absolute; right: 16%; top: 13%; width: 46px; height: 46px; border-radius: 50%; background: #FFD25E; box-shadow: 0 0 0 10px rgba(255,210,94,0.25)"></span>
+<span style="position: absolute; left: 21%; bottom: 30%; width: 58%; height: 30%; background: #F6EFE6; border-radius: 2px"></span>
+<span style="position: absolute; left: 44%; bottom: 30%; width: 12%; height: 18%; background: #0E2233; border-radius: 3px 3px 0 0"></span>
+<span style="position: absolute; left: 27%; bottom: 43%; width: 10%; height: 10%; background: #9CC6E2; border: 3px solid #FFFFFF; box-sizing: border-box"></span>
+<span style="position: absolute; left: 63%; bottom: 43%; width: 10%; height: 10%; background: #9CC6E2; border: 3px solid #FFFFFF; box-sizing: border-box"></span>
+<span style="position: absolute; left: 62%; bottom: 66%; width: 7%; height: 16%; background: #8A3A26"></span>
+<span style="position: absolute; left: 14%; bottom: 59%; width: 72%; height: 26%; clip-path: polygon(50% 0, 100% 100%, 0 100%); background: repeating-linear-gradient(180deg, #D4583A 0 9px, #B9452B 9px 11px)"></span>
+<span style="position: absolute; left: 14px; bottom: 14px; display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 12px; background: #FFFFFF; box-shadow: 0 10px 24px -10px rgba(14,34,51,0.35); font-size: 12px; line-height: 1.3"><span style="width: 8px; height: 8px; border-radius: 50%; background: #1FA463; box-shadow: 0 0 0 4px rgba(31,164,99,0.18)"></span><span><span style="display: block; color: #4F6475">{{ D.slot }}</span><strong style="font-weight: 600; color: #0E2233">{{ D.when }}</strong></span></span>
+</div>
+</div>
+</div>
+</div>

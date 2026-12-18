@@ -254,7 +254,7 @@ def write(rel, html):
 
 
 # ---- fonts: hosted on the site itself (no visitor requests to Google) ----
-FONT_FAMILIES = 'family=Syne:wght@400..800&family=Archivo:wght@300..700&family=Montserrat:wght@400;700;800'
+FONT_FAMILIES = 'family=Syne:wght@400..800&family=Archivo:wght@300..700&family=Montserrat:wght@400;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,800'
 FONT_CSS = '/fonts/fonts.css'
 
 

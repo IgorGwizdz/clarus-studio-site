@@ -35,3 +35,5 @@ img{max-width:100%}
 .aft.dragging{transition:none}
 
 @media (max-width: 1024px){.stp{animation:none!important;opacity:1!important;transform:none!important}}
+
+@media (max-width: 760px){.agrid{grid-template-columns:1fr!important}}
